@@ -26,6 +26,10 @@ updates:
     # Revisit these when raising the minimum Node runtime or when Shopify's
     # app adapter supports React Router 8. Newer majors are not compatible yet.
     ignore:
+      # Shopify's preset currently bundles CLI 6 plugins. CLI 8 breaks schema
+      # introspection on a clean checkout; keep the CLI aligned with the preset.
+      - dependency-name: '@graphql-codegen/cli'
+        update-types: ['version-update:semver-major']
       - dependency-name: '@types/node'
         update-types: ['version-update:semver-major']
       - dependency-name: 'react-router'

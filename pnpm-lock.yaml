@@ -79,8 +79,8 @@ importers:
         specifier: ^9.39.5
         version: 9.39.5
       '@graphql-codegen/cli':
-        specifier: ^8.0.0
-        version: 8.0.0(@parcel/watcher@2.6.0)(@types/node@22.20.7)(graphql@16.15.0)(typescript@5.9.3)
+        specifier: ^6.3.1
+        version: 6.3.1(@parcel/watcher@2.6.0)(@types/node@22.20.7)(graphql@16.15.0)(typescript@5.9.3)
       '@react-router/dev':
         specifier: 7.18.7
         version: 7.18.7(@react-router/serve@7.18.7(react-router@7.18.7(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(typescript@5.9.3))(@types/node@22.20.7)(jiti@2.7.0)(lightningcss@1.33.0)(react-router@7.18.7(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(tsx@4.23.15)(typescript@5.9.3)(vite@8.4.2(@types/node@22.20.7)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1))(yaml@2.9.1)
@@ -224,33 +224,17 @@ packages:
     resolution: {integrity: sha512-IdlVpcDeoDATtN2cfmnVk0A4XJKhu7SlpGuSaiOFdko09YC1MD07WokWUSEdw5R2o4o8VObX2LzViQW6VXnzkA==}
     engines: {node: '>=6.9.0'}
 
-  '@babel/code-frame@8.1.5':
-    resolution: {integrity: sha512-17l1zOyhEd2QopJWkvr3vhg0r5ocqchm3vGfSYx2ehswZe3TWPwggvv/5YymwNWi5ZXwq/9R/PisbCtQDY9v+A==}
-    engines: {node: ^22.18.0 || >=24.11.0}
-
   '@babel/compat-data@7.29.17':
     resolution: {integrity: sha512-pC/HCNB1loXYCLB9S7FDieWKJiXH8LJTUGFvVAm+7hWUKBjL07EcvVITNH9KlXdS/TTSbChZHZCYx/yag6LbRw==}
     engines: {node: '>=6.9.0'}
-
-  '@babel/compat-data@8.1.5':
-    resolution: {integrity: sha512-TxpR6ijt8re3zdg0iKFzL7IENTGVOc5x4/dMx7uZbOiOocycU4sFEZ4ZPo9LSq8gq3Wur3np1MyTqxeSa2gg4A==}
-    engines: {node: ^22.18.0 || >=24.11.0}
 
   '@babel/core@7.29.17':
     resolution: {integrity: sha512-dP4g0UpATLviwEEb46bBaeL5MyW3q7LwqGoaQJvjXGS8tdpxckLtDTI9FBwA5ioVHnYoR2nRqCf1BmlMwbZV5A==}
     engines: {node: '>=6.9.0'}
 
-  '@babel/core@8.1.5':
-    resolution: {integrity: sha512-dBFtRw4siLWYIs59nSIwq8aCVjAADJa1Y/J26p1Wo5DOn0dZP946eXqHcqG3+vsHPF7qsJNLHBkRvzB9nOW23w==}
-    engines: {node: ^22.18.0 || >=24.11.0}
-
   '@babel/generator@7.29.17':
     resolution: {integrity: sha512-xjNUVINWex7s4U0vESYwa8ChCBnmvhCQ6nkAdnhM8WYPlhXvU9D9fPurOSYQLV4FwcNXacDkN/MWIPNHsTI2OA==}
     engines: {node: '>=6.9.0'}
-
-  '@babel/generator@8.1.5':
-    resolution: {integrity: sha512-0/OWwu+QyJEgM8YXfJ9UVgoDY9JxsqD+Ue8aVvfdgjbknxbWXDGlYB4ZLF+5O+16oOxj5GZTPa72PQM1pASNSQ==}
-    engines: {node: ^22.18.0 || >=24.11.0}
 
   '@babel/helper-annotate-as-pure@7.29.17':
     resolution: {integrity: sha512-fvR+p3NNtZADSaekH7R5hVcv8uv0kDCXWlro7XVlH867QOLHs+u1e6NVcmCX7TUJNL9nqIVwNcz0Um3Glo0niQ==}
@@ -259,10 +243,6 @@ packages:
   '@babel/helper-compilation-targets@7.29.17':
     resolution: {integrity: sha512-6uFqkZstBw0lSRaEr/7HNuqURHubX4BvnN0FbbIBNFa5/nUcKLp5AFubCcUlbik9mI/Ztsz3mdjjpqoF3dVqrA==}
     engines: {node: '>=6.9.0'}
-
-  '@babel/helper-compilation-targets@8.1.5':
-    resolution: {integrity: sha512-9Sf3WnKz3YU9FsVQX8Xh/djO6pRRS4uUVPsLfm2npMlHIPxweMsXcZmMspkaLmwsA6edrHw4WmmOKQawgjc8mA==}
-    engines: {node: ^22.18.0 || >=24.11.0}
 
   '@babel/helper-create-class-features-plugin@7.29.18':
     resolution: {integrity: sha512-nQIZFPNQuvKRRBrRmzBuPDmU5kERphojLIqkPbiuA2f5gHSagxPyT5zBIj4JBSEbdGi8cxdqKqN6QEFhib14Rg==}
@@ -273,10 +253,6 @@ packages:
   '@babel/helper-globals@7.29.17':
     resolution: {integrity: sha512-SeQUwFlH8hH1vjUmBFeqwxt6Nsjp01MKEZOtZPJ86lpA4GBdb/o0dShjC+Awf7v74/+84KIL1RiJ4TOJj6gU+A==}
     engines: {node: '>=6.9.0'}
-
-  '@babel/helper-globals@8.1.5':
-    resolution: {integrity: sha512-gT1y8qmSMjjwPYN+2KfnQhEwRLOqxUQaH/iYSkNX+GNzeAY42S/j8ZalzPs9+lJ0SebL3TYqN36JtDQe19LQcA==}
-    engines: {node: ^22.18.0 || >=24.11.0}
 
   '@babel/helper-member-expression-to-functions@7.29.18':
     resolution: {integrity: sha512-o6pvKH62awhMKXgjTDXfKdUBM6ZIaKoeqKHuZiADWQnOl3H+L8vLp5CdL5BgMSD5scUe220RgdFZ3jfKsWhEgQ==}
@@ -314,42 +290,21 @@ packages:
     resolution: {integrity: sha512-iY5lvqFhfgMXp4o4zWads4NvQZXizBxzCoADPOgFMcMwk1XefAdBJbc9i1y94aflY57lokjOjRTa3AOOW9R7BQ==}
     engines: {node: '>=6.9.0'}
 
-  '@babel/helper-string-parser@8.1.5':
-    resolution: {integrity: sha512-Bum324sUteUXxK0d5sAEyeuXxevfBamn+SmZL6PCD9dn7qq7kjItMBIPl4Eh2lrg/Geuzncz/VSb4gAh5EmDVA==}
-    engines: {node: ^22.18.0 || >=24.11.0}
-
   '@babel/helper-validator-identifier@7.29.17':
     resolution: {integrity: sha512-AG+olLB+teKhkQ2WYJeaZqJwNLjtWTz1waQIP/tEYITzVzpdHLP7IXx2c/bH2JTsNCgvWlkqdCv91xcb8lul8Q==}
     engines: {node: '>=6.9.0'}
-
-  '@babel/helper-validator-identifier@8.1.5':
-    resolution: {integrity: sha512-NRlPW1cWEuh3BRjDsro0vFFjKyqRKP4Xkan1CDcYu5igr4mXgnQ3xjWRTBl7gXyEX3UUvZl1MBbPPdqsTvPflg==}
-    engines: {node: ^22.18.0 || >=24.11.0}
 
   '@babel/helper-validator-option@7.29.17':
     resolution: {integrity: sha512-Pr+bjfbd4TYVax16KyHVyElTnid5nbWQWQvA/dPlESoKVZ8B4eTAUhoqug/mtD9hWAEgIQIOyvjUBMI9HjdrGw==}
     engines: {node: '>=6.9.0'}
 
-  '@babel/helper-validator-option@8.1.5':
-    resolution: {integrity: sha512-56nVERcpvmUXKOZTalX2CY2AC1/TXGAzXOsvheWYbxOXOJQHHk3SaB5ONz/DNDt/dLeJ/eXhLPn8L3pvCKJA4A==}
-    engines: {node: ^22.18.0 || >=24.11.0}
-
   '@babel/helpers@7.29.17':
     resolution: {integrity: sha512-Q7LRJjIiFAiOtfkVBzXe4op1tQ8dXYsRsdojKzLfERndnXcmyyn9RZIBlSJzFo0O3CouXV3Tvb8AGolaDr1M7A==}
     engines: {node: '>=6.9.0'}
 
-  '@babel/helpers@8.1.5':
-    resolution: {integrity: sha512-5zrfe5e2MpzmB172667S2TvOPEaE7KNRcGv5JLeMnIU9EUyAWAX/7Jb4wEZhCCbTM058WkVCXiQRtyBxbVn+NA==}
-    engines: {node: ^22.18.0 || >=24.11.0}
-
   '@babel/parser@7.29.18':
     resolution: {integrity: sha512-4FReFlhYgNWMP0TtJaRKdaaARKakI6Gy6j47eOX5fEqVDO3UyftaxM9vHWvGLgWcX88sYJ8w+3ofHuBTrrpXDA==}
     engines: {node: '>=6.0.0'}
-    hasBin: true
-
-  '@babel/parser@8.1.6':
-    resolution: {integrity: sha512-ewaBwtMMn8yE9QWL1HFqeLuUYn+x99czIYeK+zy0Be6RvVsSLbXf8T9/MO4u9WUHBtmAfjLbIBNbQUvPuDRE/Q==}
-    engines: {node: ^22.18.0 || >=24.11.0}
     hasBin: true
 
   '@babel/plugin-syntax-jsx@7.29.17':
@@ -393,25 +348,13 @@ packages:
     resolution: {integrity: sha512-D4nOLKOzIBwn7/Z78h3UPEwzFObmPVTukBJ9+63BijgMVeLj6mQ77FJb6YCZ4QBo6VjAk/yj4QnpKusTcBy6vA==}
     engines: {node: '>=6.9.0'}
 
-  '@babel/template@8.1.5':
-    resolution: {integrity: sha512-TQ93WXLEzq68PqHYWlw/vvB73czGWcwWM0zTwvojSrXcf08hMormBOzGWeYAUt0d1RhzususbwCmF9WAynnPdQ==}
-    engines: {node: ^22.18.0 || >=24.11.0}
-
   '@babel/traverse@7.29.18':
     resolution: {integrity: sha512-4d9bEGBJqWmJAih7+fkSQQIzcnmzhXhk4Y7s3iBNj+EMBN/IkmX//3wa0HG0hH4vzf0oJfbqg0FWCmVn7rTFAQ==}
     engines: {node: '>=6.9.0'}
 
-  '@babel/traverse@8.1.6':
-    resolution: {integrity: sha512-ozfaqpVaO4yW7GxTV8JirKIW0ZrAilzfm/7RpoLo1K1OlZCpJAnUISrcwn7fMaIF/5IB0VVVF8HuKTrAaCg5YA==}
-    engines: {node: ^22.18.0 || >=24.11.0}
-
   '@babel/types@7.29.18':
     resolution: {integrity: sha512-mE7CnaDw8d6YZeACu9N6OVAI/XJ0G4QmWGBfQ0jC+1UOvZheAwPeygLhDZ1sCce9lR4q/NuCfa4r6Jqs86Mgcg==}
     engines: {node: '>=6.9.0'}
-
-  '@babel/types@8.1.6':
-    resolution: {integrity: sha512-lEAb30uuZWs3Ws32qKeh6nWBFz5j9z+Ek8U64bNGkK1VDfd262tjPEFd6c11N9nHFvFGEnAEDTgYcM5VV+AQdA==}
-    engines: {node: ^22.18.0 || >=24.11.0}
 
   '@drizzle-team/brocli@0.10.2':
     resolution: {integrity: sha512-z33Il7l5dKjUgGULTqBsQBQwckHh5AbIuxhdsIxDDiZAzBOrZO6q9ogcWC65kU382AfynTfgNumVcNIjuIua6w==}
@@ -968,12 +911,6 @@ packages:
     peerDependencies:
       graphql: ^0.8.0 || ^0.9.0 || ^0.10.0 || ^0.11.0 || ^0.12.0 || ^0.13.0 || ^14.0.0 || ^15.0.0 || ^16.0.0
 
-  '@graphql-codegen/add@8.0.0':
-    resolution: {integrity: sha512-V6P890QPPvafeKM+uU+3u4NAqpGmtcWE5tHYl7KPjvlUKul4g5Ou4uKvTrlVchM3aR2E4LgX4dR7K9lPxDJntQ==}
-    engines: {node: '>=22.18.0'}
-    peerDependencies:
-      graphql: ^16.0.0 || ^17.0.0
-
   '@graphql-codegen/cli@6.3.1':
     resolution: {integrity: sha512-I5KkyX1SgQZPojMeQTRydB6fml4cysZq/mIdhNW4rmqdoOcTgdMPq1Tl+wtRp1VpBAOrBazJUJh1nAqJMMSPIQ==}
     engines: {node: '>=16'}
@@ -981,17 +918,6 @@ packages:
     peerDependencies:
       '@parcel/watcher': ^2.1.0
       graphql: ^0.8.0 || ^0.9.0 || ^0.10.0 || ^0.11.0 || ^0.12.0 || ^0.13.0 || ^14.0.0 || ^15.0.0 || ^16.0.0
-    peerDependenciesMeta:
-      '@parcel/watcher':
-        optional: true
-
-  '@graphql-codegen/cli@8.0.0':
-    resolution: {integrity: sha512-7CyOVEvpalfA6HdW7KH0WCdb9Piu5sGrNvvaqZY6xZOQRMSXt20UwSf4gxAep7FKkA10a7z5iihiPmKLAlErBg==}
-    engines: {node: '>=22.18.0'}
-    hasBin: true
-    peerDependencies:
-      '@parcel/watcher': ^2.1.0
-      graphql: ^16.0.0 || ^17.0.0
     peerDependenciesMeta:
       '@parcel/watcher':
         optional: true
@@ -1006,39 +932,17 @@ packages:
       graphql-sock:
         optional: true
 
-  '@graphql-codegen/client-preset@7.0.1':
-    resolution: {integrity: sha512-1LmlpSc0fvLKh+eXVkR5BF2JsWLxciFAbXCqo8Ne2G6xAm/dPTIig31Y2EhcCo3dq8oC79e95676k14m8DmEdA==}
-    engines: {node: '>=22.18.0'}
-    peerDependencies:
-      graphql: ^16.0.0 || ^17.0.0
-      graphql-sock: ^1.0.0
-    peerDependenciesMeta:
-      graphql-sock:
-        optional: true
-
   '@graphql-codegen/core@5.0.2':
     resolution: {integrity: sha512-7RX0wwjoWPlLG/tUmpaTK91ZZqHcACNWpRL0nGnnJaJrORie9pgmX8JPrcwBgYiHSC+3ERo9xY91RFPem/VrpQ==}
     engines: {node: '>=16'}
     peerDependencies:
       graphql: ^0.8.0 || ^0.9.0 || ^0.10.0 || ^0.11.0 || ^0.12.0 || ^0.13.0 || ^14.0.0 || ^15.0.0 || ^16.0.0
 
-  '@graphql-codegen/core@7.0.0':
-    resolution: {integrity: sha512-Mi+hKy8BLk0qTUDp9FiwADOfP0JJp6kusLCxo5S2Mj0yU5uqP+GvQTaJP/2Wkn0a7aMT2Ehh5KDzlfhwQORZEw==}
-    engines: {node: '>=22.18.0'}
-    peerDependencies:
-      graphql: ^16.0.0 || ^17.0.0
-
   '@graphql-codegen/gql-tag-operations@5.2.0':
     resolution: {integrity: sha512-B9gtJ4ziqpIv+7mHqwjtpYLFOuv0GmmRGpNDoWKM2VIx4OQqgI84d6OHKYCVeO7yu3mUr0QPvUgkSyuLVrdukA==}
     engines: {node: '>=16'}
     peerDependencies:
       graphql: ^0.8.0 || ^0.9.0 || ^0.10.0 || ^0.11.0 || ^0.12.0 || ^0.13.0 || ^14.0.0 || ^15.0.0 || ^16.0.0
-
-  '@graphql-codegen/gql-tag-operations@7.0.0':
-    resolution: {integrity: sha512-P3A1PX/IS0dDJeejvCV35uT9uVS1+bwwat4s5KCitvMr3OAIFsNn7K0jo9Fr/8hFM6C4bgNBvyCa0s93ERqX5Q==}
-    engines: {node: '>=22.18.0'}
-    peerDependencies:
-      graphql: ^16.0.0 || ^17.0.0
 
   '@graphql-codegen/introspection@5.0.2':
     resolution: {integrity: sha512-2Y1xC4A/6yudxvpyHLF6wcrZSm1BBGsaxabbZJCWebImXdYNU+yAdbiiaHfYrHMUEVgPnjo/qo4gt0m8JqeRHQ==}
@@ -1058,12 +962,6 @@ packages:
     peerDependencies:
       graphql: ^0.8.0 || ^0.9.0 || ^0.10.0 || ^0.11.0 || ^0.12.0 || ^0.13.0 || ^14.0.0 || ^15.0.0 || ^16.0.0
 
-  '@graphql-codegen/plugin-helpers@8.0.0':
-    resolution: {integrity: sha512-0hrr9xnXIpOU9TM/UOCdap79IiPFN9AIxHCfCNn/RnyXeZ992jQ+UvvB732MPGgZXa0lgk7IwieCY+uTwKje+A==}
-    engines: {node: '>=22.18.0'}
-    peerDependencies:
-      graphql: ^16.0.0 || ^17.0.0
-
   '@graphql-codegen/schema-ast@4.1.0':
     resolution: {integrity: sha512-kZVn0z+th9SvqxfKYgztA6PM7mhnSZaj4fiuBWvMTqA+QqQ9BBed6Pz41KuD/jr0gJtnlr2A4++/0VlpVbCTmQ==}
     peerDependencies:
@@ -1075,23 +973,11 @@ packages:
     peerDependencies:
       graphql: ^0.8.0 || ^0.9.0 || ^0.10.0 || ^0.11.0 || ^0.12.0 || ^0.13.0 || ^14.0.0 || ^15.0.0 || ^16.0.0
 
-  '@graphql-codegen/schema-ast@7.0.0':
-    resolution: {integrity: sha512-iH0yUbu6HjEh/IPdttCm1daOPsLFr75dyS+vyfu7bJbXZhlukmjEFrRvlyqJLiZyuD5/GXK/Rn4Exc9v95v7oA==}
-    engines: {node: '>=22.18.0'}
-    peerDependencies:
-      graphql: ^16.0.0 || ^17.0.0
-
   '@graphql-codegen/typed-document-node@6.1.8':
     resolution: {integrity: sha512-+qDdiJSQ7Ol+vpLMAH8ZJok50CvlYxA6seQ7cwEa3emXt8MmH5hh3zdc9unQlPc7bynoJHRCgoKk7E0B7hry0w==}
     engines: {node: '>=16'}
     peerDependencies:
       graphql: ^0.8.0 || ^0.9.0 || ^0.10.0 || ^0.11.0 || ^0.12.0 || ^0.13.0 || ^14.0.0 || ^15.0.0 || ^16.0.0
-
-  '@graphql-codegen/typed-document-node@8.0.0':
-    resolution: {integrity: sha512-g7XaZRAzCSv742JpM73y1cX/6F9fWLb9C8gWQk72KawmIVr6dR3tJJol+Xv6FuuX39xGkFIkeXUfgZ61kYPpSQ==}
-    engines: {node: '>=22.18.0'}
-    peerDependencies:
-      graphql: ^16.0.0 || ^17.0.0
 
   '@graphql-codegen/typescript-operations@4.6.1':
     resolution: {integrity: sha512-k92laxhih7s0WZ8j5WMIbgKwhe64C0As6x+PdcvgZFMudDJ7rPJ/hFqJ9DCRxNjXoHmSjnr6VUuQZq4lT1RzCA==}
@@ -1113,16 +999,6 @@ packages:
       graphql-sock:
         optional: true
 
-  '@graphql-codegen/typescript-operations@7.0.4':
-    resolution: {integrity: sha512-8oKudfOms7FEUM6HBLwUXaH8zGZlKkJs0azZ08iuKvT3CjMwErU/H4QvLiICfA+dAmIYa09OAKo3gwo7BQ/E+Q==}
-    engines: {node: '>=22.18.0'}
-    peerDependencies:
-      graphql: ^16.0.0 || ^17.0.0
-      graphql-sock: ^1.0.0
-    peerDependenciesMeta:
-      graphql-sock:
-        optional: true
-
   '@graphql-codegen/typescript@4.1.6':
     resolution: {integrity: sha512-vpw3sfwf9A7S+kIUjyFxuvrywGxd4lmwmyYnnDVjVE4kSQ6Td3DpqaPTy8aNQ6O96vFoi/bxbZS2BW49PwSUUA==}
     engines: {node: '>=16'}
@@ -1135,12 +1011,6 @@ packages:
     peerDependencies:
       graphql: ^0.12.0 || ^0.13.0 || ^14.0.0 || ^15.0.0 || ^16.0.0
 
-  '@graphql-codegen/typescript@7.0.1':
-    resolution: {integrity: sha512-e0e2H+RSpA/UVl3GYYeJQoFwlXO0WGudLZ3AqvVXK9711vmkxc16g+CfHRb+3odtDSZHkIOMwvxVbioJJnzY/w==}
-    engines: {node: '>=22.18.0'}
-    peerDependencies:
-      graphql: ^16.0.0 || ^17.0.0
-
   '@graphql-codegen/visitor-plugin-common@5.8.0':
     resolution: {integrity: sha512-lC1E1Kmuzi3WZUlYlqB4fP6+CvbKH9J+haU1iWmgsBx5/sO2ROeXJG4Dmt8gP03bI2BwjiwV5WxCEMlyeuzLnA==}
     engines: {node: '>=16'}
@@ -1152,12 +1022,6 @@ packages:
     engines: {node: '>=16'}
     peerDependencies:
       graphql: ^0.8.0 || ^0.9.0 || ^0.10.0 || ^0.11.0 || ^0.12.0 || ^0.13.0 || ^14.0.0 || ^15.0.0 || ^16.0.0
-
-  '@graphql-codegen/visitor-plugin-common@8.0.4':
-    resolution: {integrity: sha512-rscRNqf9c2IPbQzabnZxAoYkMZ+wLw6ddBub2D6OqFYILXwxl2lGMZmbY2CQpUssXa08rh09yh4yTTyXmcjIPA==}
-    engines: {node: '>=22.18.0'}
-    peerDependencies:
-      graphql: ^16.0.0 || ^17.0.0
 
   '@graphql-hive/signal@2.1.0':
     resolution: {integrity: sha512-Ypn7B005C1gGxTn8b0cgM7YkEHkH2gmqy78O6Xd/Dx81lGqLk/TXh3IxgiBRlYOoaqgfjqsS12a/vNrVRxAoJQ==}
@@ -1172,12 +1036,6 @@ packages:
     engines: {node: '>=16.0.0'}
     peerDependencies:
       graphql: ^14.0.0 || ^15.0.0 || ^16.0.0 || ^17.0.0
-
-  '@graphql-tools/apollo-engine-loader@9.0.10':
-    resolution: {integrity: sha512-Omy/a8VMeepNgETsBLQUngqcXUggj3UEEtYsNF0Uj0ntfcZHw1aoH65xRRoyd5y5hhl62XENHBiMLF1TTZgvPg==}
-    engines: {node: '>=22.18.0'}
-    peerDependencies:
-      graphql: ^16.0.0 || ^17.0.0
 
   '@graphql-tools/batch-execute@10.3.2':
     resolution: {integrity: sha512-pE0bAOgZB2eReUrs91SENAj0gELTEoxcDekfJpFZYJIxqhxWKvLr8Uqm5nhNySq0f2hnZtHOVzht8siW8dzqmA==}
@@ -1197,12 +1055,6 @@ packages:
     peerDependencies:
       graphql: ^14.0.0 || ^15.0.0 || ^16.0.0 || ^17.0.0
 
-  '@graphql-tools/code-file-loader@9.1.3':
-    resolution: {integrity: sha512-4ourNjMmoPRnyo25THwbfEJuqcY/YXD6T/xlw4Vmq5OfN0zn+ijZdmeYJ09o55XxXDIj5M8/1P6uHTJtHIS2jg==}
-    engines: {node: '>=22.18.0'}
-    peerDependencies:
-      graphql: ^16.0.0 || ^17.0.0
-
   '@graphql-tools/delegate@12.3.6':
     resolution: {integrity: sha512-g4+GqTmC6ZDEIBKhr7l8txTaXuoAeCVFqSg3HksVXLqgUQNB+lwCQC9aARTQ5An/mM7KwfXEwxg+RaH4AoYnhQ==}
     engines: {node: '>=20.0.0'}
@@ -1220,12 +1072,6 @@ packages:
     engines: {node: '>=16.0.0'}
     peerDependencies:
       graphql: ^14.0.0 || ^15.0.0 || ^16.0.0 || ^17.0.0
-
-  '@graphql-tools/documents@2.0.0':
-    resolution: {integrity: sha512-1+arqQyjv1i0sCbtCKZM42nV8PMFUOgSAZEVG/LlVV6eon9eKzUXVoMhbdGIASbr1vcFi3Grdj7w4LRGedS+5g==}
-    engines: {node: '>=22.18.0'}
-    peerDependencies:
-      graphql: ^16.0.0 || ^17.0.0
 
   '@graphql-tools/executor-common@1.1.1':
     resolution: {integrity: sha512-uYxNcTpHvrA7n4lF3+cyJVYnMO2vawgbZZCv58hjMsQgOkAUbX9lWoiclFm33792eCQxr2mxD3C7mH5WdXXf2g==}
@@ -1293,18 +1139,6 @@ packages:
     peerDependencies:
       graphql: ^14.0.0 || ^15.0.0 || ^16.0.0 || ^17.0.0
 
-  '@graphql-tools/git-loader@9.0.11':
-    resolution: {integrity: sha512-ld+zs8Fc7lBj/yaZOT/4mdc9uRryqcQy7F2Jxe5aYFrTanzp0p+57dEQPLqSvQOUH6LMw7Qu6cGxS8uspmokSA==}
-    engines: {node: '>=22.18.0'}
-    peerDependencies:
-      graphql: ^16.0.0 || ^17.0.0
-
-  '@graphql-tools/github-loader@10.0.11':
-    resolution: {integrity: sha512-ou3ABpTPAxmhdNM83sZzJQh/uUWI0uz+fb7OSAmKE1OYZ+lTwFkAegNTmB02pV827XBCMmPGtxLqgjkkZia1yA==}
-    engines: {node: '>=22.18.0'}
-    peerDependencies:
-      graphql: ^16.0.0 || ^17.0.0
-
   '@graphql-tools/github-loader@9.1.13':
     resolution: {integrity: sha512-KA/u/bKTGSj8JinzAcBFqXXh7ZGLcYUClaTMOBnAO4Gmsoq4HNOjUfPk/XyfNCSdj0yi1T//pVuJBGGaBmooNg==}
     engines: {node: '>=20.0.0'}
@@ -1328,12 +1162,6 @@ packages:
     engines: {node: '>=16.0.0'}
     peerDependencies:
       graphql: ^14.0.0 || ^15.0.0 || ^16.0.0 || ^17.0.0
-
-  '@graphql-tools/graphql-tag-pluck@9.0.11':
-    resolution: {integrity: sha512-myqLFau9MAOIqUuMYL8JLJ50V6gPDF0Y9q9UMAOPTleMG/rTpY6yME94oo/1v/jg/YFM+8DJHI9Gr4pGnKpayg==}
-    engines: {node: '>=22.18.0'}
-    peerDependencies:
-      graphql: ^16.0.0 || ^17.0.0
 
   '@graphql-tools/import@7.2.4':
     resolution: {integrity: sha512-QmAfaw+5yGsnVyIYR3GmbMir6/oN64Ac+5792s6IM9yc6oVgALjYmk42K3GBDKcY8QfAE3B8Xl8l9Mtr+qxMCw==}
@@ -1395,23 +1223,11 @@ packages:
     peerDependencies:
       graphql: ^14.0.0 || ^15.0.0 || ^16.0.0 || ^17.0.0
 
-  '@graphql-tools/optimize@3.0.0':
-    resolution: {integrity: sha512-ICKFgs4VIcAPtQAbNrrp8HnpV7RdHY6m189cUqxjcmAtzxHrfVftWV+QBHqYuzXZW7eyKZP9bDerzQUE8QMS4Q==}
-    engines: {node: '>=22.18.0'}
-    peerDependencies:
-      graphql: ^16.0.0 || ^17.0.0
-
   '@graphql-tools/relay-operation-optimizer@7.1.14':
     resolution: {integrity: sha512-dpU5rev9s7rl1tj2xXLunp/bjGr57fgw4FxlIj7uA397ka93tLJsXANlH/Paix5I0qbtsqyrgt3xtapJBgmJ4w==}
     engines: {node: '>=16.0.0'}
     peerDependencies:
       graphql: ^14.0.0 || ^15.0.0 || ^16.0.0 || ^17.0.0
-
-  '@graphql-tools/relay-operation-optimizer@8.0.10':
-    resolution: {integrity: sha512-/R2sJacBY0vEaEjT4GJaIxarXpxfIRGd+RXW2XkhARORukgE+Dr0zfgQrVfCXhckd4XJT/B6Cm52H2PzaeC9bw==}
-    engines: {node: '>=22.18.0'}
-    peerDependencies:
-      graphql: ^16.0.0 || ^17.0.0
 
   '@graphql-tools/schema@10.1.5':
     resolution: {integrity: sha512-F0Onw0ZBREakKGqcgsKhdSCjOXgmntzQWL0QA+/WrwKmnJ7nJRyGKUJavwuVZL2TrXblaIUvQxm4t1h3FuA3cA==}
@@ -1490,22 +1306,9 @@ packages:
     resolution: {integrity: sha512-S8qNSZiYzFd0wAcyG5AXCvUHC5Sr7xpZ9wZ2py9XR88jUz8wooStVx5M6dRzczbBWjic9NP7+rY0Xi7qqK/aMQ==}
     engines: {node: '>=18'}
 
-  '@inquirer/ansi@2.1.2':
-    resolution: {integrity: sha512-gs91nc/KlpNAEWKdSrxZ+Sqwv/IxWMXvGkORdr0gmAz1eDre1o9Y7RCusRMS78TvUyNGiy+nPjQpIsMk2FDZfg==}
-    engines: {node: '>=23.5.0 || ^22.13.0 || ^20.17.0'}
-
   '@inquirer/checkbox@4.3.2':
     resolution: {integrity: sha512-VXukHf0RR1doGe6Sm4F0Em7SWYLTHSsbGfJdS9Ja2bX5/D5uwVOEjr07cncLROdBvmnvCATYEWlHqYmXv2IlQA==}
     engines: {node: '>=18'}
-    peerDependencies:
-      '@types/node': '>=18'
-    peerDependenciesMeta:
-      '@types/node':
-        optional: true
-
-  '@inquirer/checkbox@5.3.2':
-    resolution: {integrity: sha512-UQTVHrlPwCqr2nLYXkGIAphFWKus1RawUpflWTrDZHXmo33DHFGLJIrAoyWQXcsDB9HrbZglIZdepgqUx1QP0Q==}
-    engines: {node: '>=23.5.0 || ^22.13.0 || ^20.17.0'}
     peerDependencies:
       '@types/node': '>=18'
     peerDependenciesMeta:
@@ -1521,27 +1324,9 @@ packages:
       '@types/node':
         optional: true
 
-  '@inquirer/confirm@6.4.2':
-    resolution: {integrity: sha512-4vqBFW+CLfZRwfA5DHAPMvpR3KA7JEoWEpiqkQFAEKKodc60R5I4P2Cus0dKP5hQokkhzvp3plGuhqHY0gvq7A==}
-    engines: {node: '>=23.5.0 || ^22.13.0 || ^20.17.0'}
-    peerDependencies:
-      '@types/node': '>=18'
-    peerDependenciesMeta:
-      '@types/node':
-        optional: true
-
   '@inquirer/core@10.3.2':
     resolution: {integrity: sha512-43RTuEbfP8MbKzedNqBrlhhNKVwoK//vUFNW3Q3vZ88BLcrs4kYpGg+B2mm5p2K/HfygoCxuKwJJiv8PbGmE0A==}
     engines: {node: '>=18'}
-    peerDependencies:
-      '@types/node': '>=18'
-    peerDependenciesMeta:
-      '@types/node':
-        optional: true
-
-  '@inquirer/core@12.1.2':
-    resolution: {integrity: sha512-nKOyNA7cimSDAxFP0P4kl4cOpt1FsGghAlh/PQBoHoz4tKmg9PWhlGD2OEJMuZevR3g8X4SVNrIo7Z6iRzCC4Q==}
-    engines: {node: '>=23.5.0 || ^22.13.0 || ^20.17.0'}
     peerDependencies:
       '@types/node': '>=18'
     peerDependenciesMeta:
@@ -1557,27 +1342,9 @@ packages:
       '@types/node':
         optional: true
 
-  '@inquirer/editor@5.5.1':
-    resolution: {integrity: sha512-0sUBu92CPVN9QtqqM6axDIpZV4kFwv535+GH9lhzt+jGQL9cHhcFw0aJ1HAmLI46rWC6IPnXKvjfK8hF9f/42w==}
-    engines: {node: '>=23.5.0 || ^22.13.0 || ^20.17.0'}
-    peerDependencies:
-      '@types/node': '>=18'
-    peerDependenciesMeta:
-      '@types/node':
-        optional: true
-
   '@inquirer/expand@4.0.23':
     resolution: {integrity: sha512-nRzdOyFYnpeYTTR2qFwEVmIWypzdAx/sIkCMeTNTcflFOovfqUk+HcFhQQVBftAh9gmGrpFj6QcGEqrDMDOiew==}
     engines: {node: '>=18'}
-    peerDependencies:
-      '@types/node': '>=18'
-    peerDependenciesMeta:
-      '@types/node':
-        optional: true
-
-  '@inquirer/expand@5.2.2':
-    resolution: {integrity: sha512-g+PkRwHPrkmOjbdUerKg6epKEPR467Ivpu4iEFuJcVgkyXjDzVjNczC3A+nuZ6g6g01PbEb+J2CkeSXIAPKP8Q==}
-    engines: {node: '>=23.5.0 || ^22.13.0 || ^20.17.0'}
     peerDependencies:
       '@types/node': '>=18'
     peerDependenciesMeta:
@@ -1593,35 +1360,13 @@ packages:
       '@types/node':
         optional: true
 
-  '@inquirer/external-editor@3.1.2':
-    resolution: {integrity: sha512-+wGkB+tzrQDPGUzq/lQpwEzLvFWT5brOL45NZS94G5jaiqI119RhLPartotP5Nr7z9nPGX537LgPLY4WVACykw==}
-    engines: {node: '>=23.5.0 || ^22.13.0 || ^20.17.0'}
-    peerDependencies:
-      '@types/node': '>=18'
-    peerDependenciesMeta:
-      '@types/node':
-        optional: true
-
   '@inquirer/figures@1.0.15':
     resolution: {integrity: sha512-t2IEY+unGHOzAaVM5Xx6DEWKeXlDDcNPeDyUpsRc6CUhBfU3VQOEl+Vssh7VNp1dR8MdUJBWhuObjXCsVpjN5g==}
     engines: {node: '>=18'}
 
-  '@inquirer/figures@2.1.1':
-    resolution: {integrity: sha512-63AOoKi9Wlsd1G+X5dKRg15GzN/WIEf0VghxHkcVn9JswideMlwq40qJMAO3II6JyhpDZPmi3CmVKjwOSYBAmA==}
-    engines: {node: '>=23.5.0 || ^22.13.0 || ^20.17.0'}
-
   '@inquirer/input@4.3.1':
     resolution: {integrity: sha512-kN0pAM4yPrLjJ1XJBjDxyfDduXOuQHrBB8aLDMueuwUGn+vNpF7Gq7TvyVxx8u4SHlFFj4trmj+a2cbpG4Jn1g==}
     engines: {node: '>=18'}
-    peerDependencies:
-      '@types/node': '>=18'
-    peerDependenciesMeta:
-      '@types/node':
-        optional: true
-
-  '@inquirer/input@5.2.2':
-    resolution: {integrity: sha512-/W3n9NkzbwfVKU+4wcV49WFXHJJ30+vTlcc5XRxerf/I5Y/jrjcZhfz5OKTxM27mo7iT9XCWWQk+jVRFu+UTWw==}
-    engines: {node: '>=23.5.0 || ^22.13.0 || ^20.17.0'}
     peerDependencies:
       '@types/node': '>=18'
     peerDependenciesMeta:
@@ -1637,27 +1382,9 @@ packages:
       '@types/node':
         optional: true
 
-  '@inquirer/number@4.3.2':
-    resolution: {integrity: sha512-syLJyI7JA8aVrP5RWvBbt1LckMQbVUXTQnX0DjuXVm7nLYZfoDK1wR8sovE3O/fB2YLrVVRGnEBWuTtX8wwuCg==}
-    engines: {node: '>=23.5.0 || ^22.13.0 || ^20.17.0'}
-    peerDependencies:
-      '@types/node': '>=18'
-    peerDependenciesMeta:
-      '@types/node':
-        optional: true
-
   '@inquirer/password@4.0.23':
     resolution: {integrity: sha512-zREJHjhT5vJBMZX/IUbyI9zVtVfOLiTO66MrF/3GFZYZ7T4YILW5MSkEYHceSii/KtRk+4i3RE7E1CUXA2jHcA==}
     engines: {node: '>=18'}
-    peerDependencies:
-      '@types/node': '>=18'
-    peerDependenciesMeta:
-      '@types/node':
-        optional: true
-
-  '@inquirer/password@5.3.2':
-    resolution: {integrity: sha512-xSC9tCfl9jogTm40DM9aTZn9AeOdgy1lHr05Fa+JF0VzvOS1q1nQwrLEkyJNMaBw0K3gXzckAL5w+KEwz3syvA==}
-    engines: {node: '>=23.5.0 || ^22.13.0 || ^20.17.0'}
     peerDependencies:
       '@types/node': '>=18'
     peerDependenciesMeta:
@@ -1673,27 +1400,9 @@ packages:
       '@types/node':
         optional: true
 
-  '@inquirer/prompts@8.8.2':
-    resolution: {integrity: sha512-ijlUuQW495uTQwxeRWRFMe9IcjMxenxzcWPx5xE8Q7r8sSNPyU3YZlajaohnAQLzQ4LibCFvYlS3UmnDIuhqew==}
-    engines: {node: '>=23.5.0 || ^22.13.0 || ^20.17.0'}
-    peerDependencies:
-      '@types/node': '>=18'
-    peerDependenciesMeta:
-      '@types/node':
-        optional: true
-
   '@inquirer/rawlist@4.1.11':
     resolution: {integrity: sha512-+LLQB8XGr3I5LZN/GuAHo+GpDJegQwuPARLChlMICNdwW7OwV2izlCSCxN6cqpL0sMXmbKbFcItJgdQq5EBXTw==}
     engines: {node: '>=18'}
-    peerDependencies:
-      '@types/node': '>=18'
-    peerDependenciesMeta:
-      '@types/node':
-        optional: true
-
-  '@inquirer/rawlist@5.4.2':
-    resolution: {integrity: sha512-WRNOwIlXuAnedWpv+VYxNDAl0GBi+UZ01QicZWkqm08H7k4GxksCsz75AEWqTJ0hWs4Faz7KDA5GcB61QR/CUQ==}
-    engines: {node: '>=23.5.0 || ^22.13.0 || ^20.17.0'}
     peerDependencies:
       '@types/node': '>=18'
     peerDependenciesMeta:
@@ -1709,27 +1418,9 @@ packages:
       '@types/node':
         optional: true
 
-  '@inquirer/search@4.4.2':
-    resolution: {integrity: sha512-qslHsvjJqSj9V5tr4cf64opmHX8MwPt2lmBXwZOFsHp/0touJRWfnrauGdZyMKdw4nZUfZ/CWDokVURxWDz2Uw==}
-    engines: {node: '>=23.5.0 || ^22.13.0 || ^20.17.0'}
-    peerDependencies:
-      '@types/node': '>=18'
-    peerDependenciesMeta:
-      '@types/node':
-        optional: true
-
   '@inquirer/select@4.4.2':
     resolution: {integrity: sha512-l4xMuJo55MAe+N7Qr4rX90vypFwCajSakx59qe/tMaC1aEHWLyw68wF4o0A4SLAY4E0nd+Vt+EyskeDIqu1M6w==}
     engines: {node: '>=18'}
-    peerDependencies:
-      '@types/node': '>=18'
-    peerDependenciesMeta:
-      '@types/node':
-        optional: true
-
-  '@inquirer/select@5.3.2':
-    resolution: {integrity: sha512-Qr0NmSK4s0iAhPqTh8vOQOzotgilsQAAHUAJ6mR/NYp9sQjUaz384KoV9XriovyALHPcjoVJq6AbLFvAXdBhLQ==}
-    engines: {node: '>=23.5.0 || ^22.13.0 || ^20.17.0'}
     peerDependencies:
       '@types/node': '>=18'
     peerDependenciesMeta:
@@ -1745,23 +1436,11 @@ packages:
       '@types/node':
         optional: true
 
-  '@inquirer/type@4.3.2':
-    resolution: {integrity: sha512-8qv52TJcz1pUvUcZ4VFJ2xSQQEI3DVbCUJFfVORQ6qAqgb8XaUuNZaZ6ET3D8p9ZBv2dWvNAKPamXNYk+o2vig==}
-    engines: {node: '>=23.5.0 || ^22.13.0 || ^20.17.0'}
-    peerDependencies:
-      '@types/node': '>=18'
-    peerDependenciesMeta:
-      '@types/node':
-        optional: true
-
   '@isaacs/nonrecursive-glob-match@1.1.0':
     resolution: {integrity: sha512-GPm/Dbvk5RLmhRnxXIa7nTpK0xtl4E0wj0MslsuNiJ1FIROU+2+9lgUC/dgF7Ey4QCWhfEsgxilMRMCdHPfDfw==}
 
   '@jridgewell/gen-mapping@0.3.13':
     resolution: {integrity: sha512-2kkt/7niJ6MgEPxF0bYdQ6etZaA+fQvDcLKckhy1yIQOzaoKjBBjSj63/aLVjYE3qhRt5dvM+uUyfCg6UKCBbA==}
-
-  '@jridgewell/gen-mapping@0.4.0-beta.0':
-    resolution: {integrity: sha512-JdGNkbE4GlNPYQhM0L95fBQr7ctLZJ276QXQLTad4t1oSdnnCI3fDq9DW3BqYAWv8Wc3+HS+4Gsii1oPMCfz1w==}
 
   '@jridgewell/remapping@2.3.5':
     resolution: {integrity: sha512-LI9u/+laYG4Ds1TDKSJW2YPrIlcVYOwi2fUC6xB43lueCjgxV4lffOCZCtYFiH6TNOX+tQKXx97T4IKHbhyHEQ==}
@@ -2424,9 +2103,6 @@ packages:
   '@types/chai@5.2.3':
     resolution: {integrity: sha512-Mw558oeA9fFbv65/y4mHtXDs9bPnFMZAL/jxdPFUpOHHIXX91mcgEHbS5Lahr+pwZFR8A7GQleRWeI6cGFC2UA==}
 
-  '@types/convert-source-map@2.0.3':
-    resolution: {integrity: sha512-ag0BfJLZf6CQz8VIuRIEYQ5Ggwk/82uvTQf27RcpyDNbY0Vw49LIPqAxk5tqYfrCs9xDaIMvl4aj7ZopnYL8bA==}
-
   '@types/deep-eql@4.0.2':
     resolution: {integrity: sha512-c9h9dVVMigMPc4bwTvC5dxqtqJZwQPePsWjPlpSOnojbor6pGqdk541lfA7AqFQr5pB1BRdq0juY9db81BwyFw==}
 
@@ -2435,12 +2111,6 @@ packages:
 
   '@types/estree@1.0.11':
     resolution: {integrity: sha512-YBdNe5JcjYR0sPhJW1QIeRCmI11YhYvaRuGCs9+WCeTTb+Yhb2BE2XMe5/wAqF10FK5g3+q1PDhQABfT7aX0gg==}
-
-  '@types/gensync@1.0.5':
-    resolution: {integrity: sha512-MbsRCT7mTikHwKZ0X+LVUTLRrZZRLipTuXEO9qOYO+zmjMVk81axyClMROf6uoPD9MRVu46bx8zoR0Ad9q3NAg==}
-
-  '@types/jsesc@2.5.1':
-    resolution: {integrity: sha512-9VN+6yxLOPLOav+7PwjZbxiID2bVaeq0ED4qSQmdQTdjnXJSaCVKTR58t15oqH1H5t8Ng2ZX1SabJVoN9Q34bw==}
 
   '@types/json-schema@7.0.15':
     resolution: {integrity: sha512-5+fP8P8MFNC+AyZCDxrB2pkZFPGzqQWUzpSeuuVLvm8VMcorNYavBqoFcxK8bQz4Qsbn4oUEEem4wDLfcysGHA==}
@@ -2792,10 +2462,6 @@ packages:
     resolution: {integrity: sha512-Hdw8qdNiqdJ8LqT0iK0sVzkFbzg6fhnQqqfWhBDxcHZvU75+B+ayzTy8x+k5Ix0Y92XOhOUlx74ps+bA6BeYMQ==}
     engines: {node: '>=8'}
 
-  auto-bind@5.0.1:
-    resolution: {integrity: sha512-ooviqdwwgfIfNmDwo94wlshcdzfO64XV0Cg6oDsDYBJfITDz1EngD2z7DkbvCWn+XIMsIqW27sEVF6qcpJrRcg==}
-    engines: {node: ^12.20.0 || ^14.13.1 || >=16.0.0}
-
   available-typed-arrays@1.0.7:
     resolution: {integrity: sha512-wvUjBtSGN7+7SjNpq/9M2Tg350UZD3q62IFZLbRAR1bSMlCo1ZaeW+BJ+D090e4hIIZLBcTDWe4Mh4jvUDajzQ==}
     engines: {node: '>= 0.4'}
@@ -2895,21 +2561,11 @@ packages:
     resolution: {integrity: sha512-oKnbhFyRIXpUuez8iBMmyEa4nbj4IOQyuhc/wy9kY7/WVPcwIO9VA668Pu8RkO7+0G76SLROeyw9CpQ061i4mA==}
     engines: {node: '>=10'}
 
-  chalk@5.6.2:
-    resolution: {integrity: sha512-7NzBL0rN6fMUW+f7A6Io4h40qQlG+xGmtMxfbnH/K7TAtt8JQWVQK+6g0UXKMeVJoyV5EkkNsErQ8pVD3bLHbA==}
-    engines: {node: ^12.17.0 || ^14.13 || >=16.0.0}
-
   change-case-all@1.0.15:
     resolution: {integrity: sha512-3+GIFhk3sNuvFAJKU46o26OdzudQlPNBCu1ZQi3cMeMHhty1bhDxu2WrEilVNYaGvqUtR1VSigFcJOiS13dRhQ==}
 
-  change-case-all@2.2.0:
-    resolution: {integrity: sha512-/BSm9RoX2fl1bcfZI5dHLOGPqsH0Yf5igEPs76SUGZs52EryPcNrSyJUCNcYNrH5VTThnHDmDs0vjPasNeBOLg==}
-
   change-case@4.1.2:
     resolution: {integrity: sha512-bSxY2ws9OtviILG1EiY5K7NNxkqg/JnRnFxLtKQ96JaviiIxi7djMrSd0ECT9AC+lttClmYwKw53BWpOMblo7A==}
-
-  change-case@5.4.4:
-    resolution: {integrity: sha512-HRQyTk2/YPEkt9TnUPbOpr64Uw3KOicFWPVBb+xiHvd6eBx/qPr9xqfBFDT8P2vWsvvz4jbEkfDe71W3VyNu2w==}
 
   chardet@2.2.0:
     resolution: {integrity: sha512-rddelWYNPRrXq6PtNEN2S3f6t9ILzvqaN5pVgi4kqt9jHQaXIial9PznB5iSPVlQSLNaaH22ItWz3EJtQ10+OA==}
@@ -2937,10 +2593,6 @@ packages:
   cliui@8.0.1:
     resolution: {integrity: sha512-BSeNnyus75C4//NQ9gQt1/csTXyo/8Sb+afLAkzAptFuMsod9HFokGNudZpi/oQV73hnVK+sR+5PVRMd+Dr7YQ==}
     engines: {node: '>=12'}
-
-  cliui@9.0.1:
-    resolution: {integrity: sha512-k7ndgKhwoQveBL+/1tqGJYNz097I7WOvwbmmU2AR5+magtbjPWQTS1C5vzGkBC8Ym8UWRzfKUzUUqFLypY4Q+w==}
-    engines: {node: '>=20'}
 
   color-convert@2.0.1:
     resolution: {integrity: sha512-RRECPsj7iu/xb5oKYcsFHSppFNnsj/52OVTRKb4zP5onXwVF3zVmmToNcOfGC+CRDpfK/U584fMg38ZHCaElKQ==}
@@ -3053,10 +2705,6 @@ packages:
     resolution: {integrity: sha512-Xks6RUDLZFdz8LIdR6q0MTH44k7FikOmnh5xkSjMig6ch45afc8sjTjRQf3P6ax8dMgcQrYO/AR2RGWURrruqw==}
     engines: {node: '>=18'}
 
-  debounce@3.0.0:
-    resolution: {integrity: sha512-64byRbF0/AirwbuHqB3/ZpMG9/nckDa6ZA0yd6UnaQNwbbemCOwvz2sL5sjXLHhZHADyiwLm0M5qMhltUUx+TA==}
-    engines: {node: '>=20'}
-
   debug@2.6.9:
     resolution: {integrity: sha512-bC7ElrdJaJnPbAP+1EotYvqZsb3ecl5wi6Bfi6BJTUcNowp6cvspg0jXznRTKDjm/E7AdgFBVeAPVMNcKGsHMA==}
     peerDependencies:
@@ -3124,10 +2772,6 @@ packages:
   detect-indent@6.1.0:
     resolution: {integrity: sha512-reYkTUJAZb9gUuZ2RvVCNhVHdg62RHnJ7WJl8ftMi4diZ6NWlciOzQN88pUhSELEwflJht4oQDv0F0BMlwaYtA==}
     engines: {node: '>=8'}
-
-  detect-indent@7.0.2:
-    resolution: {integrity: sha512-y+8xyqdGLL+6sh0tVeHcfP/QDd8gUgbasolJJpY7NgeQGSZ739bDtSiaiDgtoicy+mtYB81dKLxO9xRhCyIB3A==}
-    engines: {node: '>=12.20'}
 
   detect-libc@2.0.2:
     resolution: {integrity: sha512-UX6sGumvvqSaXgdKGUsgZWqcUyIXZ/vZTrlRT/iobiKhGL0zL4d3osHj3uqllWJK+i+sixDS/3COVEOFbupFyw==}
@@ -3271,10 +2915,6 @@ packages:
 
   emoji-regex@9.2.2:
     resolution: {integrity: sha512-L18DaJsXSUk2+42pv8mLs5jJT2hqFkFE4j21wOmgbUqsZ2hL72NsUU785g9RXgo3s0ZNgVl42TiHp3ZtOv/Vyg==}
-
-  empathic@2.1.0:
-    resolution: {integrity: sha512-AnfC1ATldl49/cvZdLPDjBfrRNwbDO05aibiOtzQu3qtlbJtomNLhF30HEtn/7iBz50dlMECqATo3fG0LrdEgw==}
-    engines: {node: '>=14'}
 
   encodeurl@2.0.3:
     resolution: {integrity: sha512-mIteYONiEfc4xWf2F1WXovh1c8npzS00vNeiUPdwFF+QlVJni+gNvpQltLMQhob8rew/bWWc/bGTuUr0EUGt0w==}
@@ -3536,15 +3176,6 @@ packages:
   fast-levenshtein@2.0.6:
     resolution: {integrity: sha512-DCXu6Ifhqcks7TZKY3Hxp3y6qphY5SJZmrWMDrKcERSOXWQdMhU9Ig/PYrzyw/ul9jOIyh0N4M0tbC5hodg8dw==}
 
-  fast-string-truncated-width@3.0.3:
-    resolution: {integrity: sha512-0jjjIEL6+0jag3l2XWWizO64/aZVtpiGE3t0Zgqxv0DPuxiMjvB3M24fCyhZUO4KomJQPj3LTSUnDP3GpdwC0g==}
-
-  fast-string-width@3.0.2:
-    resolution: {integrity: sha512-gX8LrtNEI5hq8DVUfRQMbr5lpaS4nMIWV+7XEbXk2b8kiQIizgnlr12B4dA3ZEx3308ze0O4Q1R+cHts8kyUJg==}
-
-  fast-wrap-ansi@0.2.4:
-    resolution: {integrity: sha512-JOeD2reFcbgF7Qz7OXH6wZ+BQUGGJYvMBjYl6wGJHhAe2sLahOawXXMYdoV37pGZnjp/RY5d5XFijOgO20CWMw==}
-
   fastq@1.20.3:
     resolution: {integrity: sha512-XKv5nnLs6nLF71NgiKJLIZFLkPyIEuOselLG7ujZnGrRfQK8HpvY+WqKhAJUAdLomwVHErVS4LfxFlPq0/FTAw==}
 
@@ -3583,10 +3214,6 @@ packages:
 
   flatted@3.6.1:
     resolution: {integrity: sha512-y+dSAAo8rcx1/R6Z3XbZkNN2bou7nx+EhemVqSpklBZdLCxJbtCG4WnuGXrDanpFht8umbN0+4BLlf8wtDoLhg==}
-
-  flru@1.0.2:
-    resolution: {integrity: sha512-kWyh8ADvHBFz6ua5xYOPnUroZTT/bwWfrCeL0Wj1dzG4/YOmOcfJ99W8dOVyyynJN35rZ9aCOtHChqQovV7yog==}
-    engines: {node: '>=6'}
 
   for-each@0.3.5:
     resolution: {integrity: sha512-dKx12eRCVIzqCxFGplyFKJMPvLEWgmNtUrpTiJIR5u97zEhRG8ySrtboPHZXx7daLxQVrl643cTzbab2tkQjxg==}
@@ -3831,9 +3458,6 @@ packages:
     resolution: {integrity: sha512-P9J71vT5nLlDeV8FHs5nNxaLbrpfAV5cF5srvbZfpwpcJoM/xZR3hiv+q+SAnuSmuGbXMWud063iIMx/V/EWZQ==}
     engines: {node: '>=12.2'}
 
-  import-meta-resolve@4.2.0:
-    resolution: {integrity: sha512-Iqv2fzaTQN28s/FwZAoFq0ZSs/7hMAHJVX+w8PZl3cY19Pxk6jFFalxQoIfW2826i/fDLXv8IiEZRIT0lDuWcg==}
-
   imurmurhash@0.1.4:
     resolution: {integrity: sha512-JmXMZ6wuvDmLiHEml9ykzqO6lwFbof0GG4IkcGaENdCRDDmMVnny7s5HsIgHCbaq0w2MyPhDqkhTUgS2LU2PHA==}
     engines: {node: '>=0.8.19'}
@@ -3995,10 +3619,6 @@ packages:
     resolution: {integrity: sha512-knxG2q4UC3u8stRGyAVJCOdxFmv5DZiRcdlIaAQXAbSfJya+OhopNotLQrstBhququ4ZpuKbDc/8S6mgXgPFPw==}
     engines: {node: '>=10'}
 
-  is-unicode-supported@2.1.0:
-    resolution: {integrity: sha512-mE00Gnza5EEB3Ds0HfMyllZzbBrmLOX3vfWoj9A9PEnTfratQ/BcaJOuMhnkhjXvb2+FkY3VuHqtAGpTPmglFQ==}
-    engines: {node: '>=18'}
-
   is-upper-case@2.0.2:
     resolution: {integrity: sha512-44pxmxAvnnAOwBg4tHPnkfvgjPwbc5QIsSstNU+YcJ1ovxVzCWpSGosPJOZh/a1tdl81fbgnLc9LLv+x2ywbPQ==}
 
@@ -4059,9 +3679,6 @@ packages:
 
   js-base64@3.9.8:
     resolution: {integrity: sha512-7NWSBPIxE0LY7ShjVwJYA2YnuzNghaxIj6S6hUbbAOqTf89Kp5UoJCVQ+3rKy1Wa+oK76bGtg/d8kgmTlXQtlw==}
-
-  js-tokens@10.0.2:
-    resolution: {integrity: sha512-DXL98F5NsFBwDz7kcb4UUlrg9ePDgBCPjK4inUYi5gahxsTrKNW8Oh6F3WAuh7hntbP41EL/DkUYccRsDfLQLQ==}
 
   js-tokens@4.0.0:
     resolution: {integrity: sha512-RdJUflcE3cUzKiMqQgsCu06FPu9UdIJO0beYbPhHN4k6apgJtifcoCtT9bcxOpYBtpD2kCM6Sbzg4CausW/PKQ==}
@@ -4208,10 +3825,6 @@ packages:
   lines-and-columns@1.2.4:
     resolution: {integrity: sha512-7ylylesZQ/PV29jhEDl3Ufjo6ZX7gCqJr5F7PKrqc93v7fzSymt1BpwEU8nAUXs8qzzvqhbjhK5QZg6Mt/HkBg==}
 
-  listr2@10.2.2:
-    resolution: {integrity: sha512-JtNtbZj8q5BnDMR7trpwvwk3RIrANtIVzEUm8w7amp6xelLgyuq+4WZoTH913XaQAoH/cNdYhaNzBPA2U3xbDw==}
-    engines: {node: '>=22.13.0'}
-
   listr2@9.0.5:
     resolution: {integrity: sha512-ME4Fb83LgEgwNw96RKNvKV4VTLuXfoKudAmm2lP8Kk87KaMK0/Xrx/aAkMWmT8mDb+3MlFDspfbCs7adjRxA2g==}
     engines: {node: '>=20.0.0'}
@@ -4229,10 +3842,6 @@ packages:
   log-symbols@4.1.0:
     resolution: {integrity: sha512-8XPvpAA8uyhfteu8pIvQxpJZ7SYYdpUivZpGy6sFsBuKRY/7rQGavedeB8aK+Zkyq6upMFVL/9AW6vOYzfRyLg==}
     engines: {node: '>=10'}
-
-  log-symbols@7.0.1:
-    resolution: {integrity: sha512-ja1E3yCr9i/0hmBVaM0bfwDjnGy8I/s6PP4DFp+yP+a+mrHO4Rm7DtmnqROTUkHIkqffC84YY7AeqX6oFk0WFg==}
-    engines: {node: '>=18'}
 
   log-update@6.1.0:
     resolution: {integrity: sha512-9ie8ItPR6tjY5uYJh8K/Zrv/RMZ5VOlOWvtZdEHYSTFKZfIBPQa9tOAEeAWhd+AnIneLJ22w5fjOYtoutpWq5w==}
@@ -4348,10 +3957,6 @@ packages:
   mute-stream@2.0.0:
     resolution: {integrity: sha512-WWdIxpyjEn+FhQJQQv9aQAYlHoNVdzIzUySNV1gHUPDSdZJ3yZn7pAAbQcV7B56Mvu881q9FZV+0Vx2xC44VWA==}
     engines: {node: ^18.17.0 || >=20.5.0}
-
-  mute-stream@3.0.0:
-    resolution: {integrity: sha512-dkEJPVvun4FryqBmZ5KhDo0K9iDXAwn08tMLDinNdRBNPcYEDiWYysLcc6k3mjTMlbP9KyylvRpd4wFtwrT9rw==}
-    engines: {node: ^20.17.0 || >=22.9.0}
 
   nanoid@3.3.20:
     resolution: {integrity: sha512-uKdg2G3GNCKQn9byYOpxbGqrT2fGO5KRt5J/8b3pok8rT6qxGWF6hxMyJiEYtAf+FVyYuD9hRaDqX5uPFYJ4ZQ==}
@@ -4862,9 +4467,6 @@ packages:
   sponge-case@1.0.1:
     resolution: {integrity: sha512-dblb9Et4DAtiZ5YSUZHLl4XhH4uK80GhAZrVXdN4O2P4gQ40Wa5UIOPUHlA/nFd2PLblBZWUioLMMAVrgpoYcA==}
 
-  sponge-case@2.0.3:
-    resolution: {integrity: sha512-i4h9ZGRfxV6Xw3mpZSFOfbXjf0cQcYmssGWutgNIfFZ2VM+YIWfD71N/kjjwK6X/AAHzBr+rciEcn/L34S8TGw==}
-
   sprintf-js@1.1.3:
     resolution: {integrity: sha512-Oo+0REFV59/rz3gfJNKQiBlwfHaSESl1pcGyABQsnnIfWOFt6JNj5gCog2U6MLZ//IGYD+nA8nI+mTShREReaA==}
 
@@ -4952,9 +4554,6 @@ packages:
   swap-case@2.0.2:
     resolution: {integrity: sha512-kc6S2YS/2yXbtkSMunBtKdah4VFETZ8Oh6ONSmSd9bRxhqTrtARUCBUiWXH3xVPpvR7tz2CSnkuXVE42EcGnMw==}
 
-  swap-case@3.0.3:
-    resolution: {integrity: sha512-6p4op8wE9CQv7uDFzulI6YXUw4lD9n4oQierdbFThEKVWVQcbQcUjdP27W8XE7V4QnWmnq9jueSHceyyQnqQVA==}
-
   sync-fetch@0.7.1:
     resolution: {integrity: sha512-tTw2sPVgJb/ZO+Uz5Cs1haWg7aL0cw+DvD8mXos+ws5YaelM3IBZ50M717T1+RD5Qq0TdeZ/EI/wVMnAdJA0Eg==}
     engines: {node: '>=22.12.0'}
@@ -5006,10 +4605,6 @@ packages:
   ts-log@2.2.7:
     resolution: {integrity: sha512-320x5Ggei84AxzlXp91QkIGSw5wgaLT6GeAH0KsqDmRZdVWW2OiSeVvElVoatk3f7nicwXlElXsoFkARiGE2yg==}
 
-  ts-log@3.0.3:
-    resolution: {integrity: sha512-4uxVlS/cbNFeSmZbXgBCq+MRkbck1iW7B2Vqd+gziasf//uZP/HFI2IcoHlyYWFgFRl+5G5iqHe4RvY/h/qUxw==}
-    engines: {node: '>=20', npm: '>=10'}
-
   tsconfck@3.1.6:
     resolution: {integrity: sha512-ks6Vjr/jEw0P1gmOVwutM3B7fWxoWBL2KRDb1JfqGVawBmO5UsvmWOQFGHBPl5yxYz4eERr19E6L7NMv+Fej4w==}
     engines: {node: ^18 || >=20}
@@ -5026,9 +4621,6 @@ packages:
 
   tslib@2.6.3:
     resolution: {integrity: sha512-xNvxJEOUiWPGhUuUdQgAJPKOOJfGnIyKySOc09XkKsgdUV/3E2zvwZYdejjmRgPCgcym1juLH3226yA7sEFJKQ==}
-
-  tslib@2.8.1:
-    resolution: {integrity: sha512-oJFu94HQb+KVduSUQL7wnpmqnfmLsOA/nAh6b6EH0wCEoK0/mPeXU6c3wKDV83MkOuHPRHtSXKKU99IBazS/2w==}
 
   tslib@2.9.1:
     resolution: {integrity: sha512-a4Ux9VKuIMHsOS7ENbEq6hK2ZGYIT27Rtl0E4eD9KqwxhKiQeMZE/9xb3IdYwWaSOyIBQLExhQgXDTYoiCxnWA==}
@@ -5135,10 +4727,6 @@ packages:
   vary@1.1.2:
     resolution: {integrity: sha512-BNGbWLfd0eUPabhkXUVm0j8uuvREyTh5ovRa/dyow/BqAbZJyC+5fU+IzQOzmAKzYqYRAISoRhdQr3eIZ/PXqg==}
     engines: {node: '>= 0.8'}
-
-  verkit@0.5.0:
-    resolution: {integrity: sha512-u4J1hr6Y+C/hit34GwL3eIcUf3wngT8TlYUjK7tk0jxydKLAq3sYvifjdTDA6U3KCKRcQCQDGf/srjxfZF3l7g==}
-    engines: {node: '>=18.12.0'}
 
   vite-node@3.2.4:
     resolution: {integrity: sha512-EbKSKh+bh1E1IFxeO0pg1n4dvoOTt0UDiXMd/qn++r98+jPO1xtJilvXldeuQ8giIB5IkpjCgMleHMNEsGH6pg==}
@@ -5316,10 +4904,6 @@ packages:
     resolution: {integrity: sha512-BN22B5eaMMI9UMtjrGd5g5eCYPpCPDUy0FJXbYsaT5zYxjFOckS53SQDE3pWkVoWpHXVb3BrYcEN4Twa55B5cA==}
     engines: {node: '>=0.10.0'}
 
-  wrap-ansi@10.0.2:
-    resolution: {integrity: sha512-6OLRNZqRntVGBm26ghZ5eZhCuWWyOkRCSn8XsOIuq5stpCE/tjLbdozd93naILZig0lmD8ANfRwnhn0DLeXGlg==}
-    engines: {node: '>=20'}
-
   wrap-ansi@6.2.0:
     resolution: {integrity: sha512-r6lPcBGxZXlIcymEu7InxDMhdW0KDxpLgoFLcguasxCaJ/SOIZwINatK9KY/tf+ZrlywOKU0UDj3ATXUBfxJXA==}
     engines: {node: '>=8'}
@@ -5360,17 +4944,9 @@ packages:
     resolution: {integrity: sha512-tVpsJW7DdjecAiFpbIB1e3qxIQsE6NoPc5/eTdrbbIC4h0LVsWhnoa3g+m2HclBIujHzsxZ4VJVA+GUuc2/LBw==}
     engines: {node: '>=12'}
 
-  yargs-parser@22.0.0:
-    resolution: {integrity: sha512-rwu/ClNdSMpkSrUb+d6BRsSkLUq1fmfsY6TOpYzTwvwkg1/NRG85KBy3kq++A8LKQwX6lsu+aWad+2khvuXrqw==}
-    engines: {node: ^20.19.0 || ^22.12.0 || >=23}
-
   yargs@17.7.3:
     resolution: {integrity: sha512-GZtjxm/J/4TSxuL3FNYjCmLktBTnIw/rVmKSIyKeYAZpmJB2ig9VauCC5xsa82GNKVKDAqpOn3KVzNt0zmrU0g==}
     engines: {node: '>=12'}
-
-  yargs@18.2.1:
-    resolution: {integrity: sha512-0jkW1G4tKoGBS83KX29iv8yjnnfWi2mpl/llURSvX+ldzzowcb7yfhGNWtoInymcYjRSqh1n/ZfcuJZoc/fZfQ==}
-    engines: {node: ^20.19.0 || ^22.12.0 || >=23}
 
   yocto-queue@0.1.0:
     resolution: {integrity: sha512-rVksvsnNCdJ/ohGc6xgPwyN8eheCxsiLM8mxuE/t/mOVqJewPuO1miLpTHQiRgTKCLexL4MeAFVagts7HmNZ2Q==}
@@ -5378,10 +4954,6 @@ packages:
 
   yoctocolors-cjs@2.1.3:
     resolution: {integrity: sha512-U/PBtDf35ff0D8X8D0jfdzHYEPFxAI7jJlxZXwCSez5M3190m+QobIfh+sWDWSHMCWWJN2AWamkegn6vr6YBTw==}
-    engines: {node: '>=18'}
-
-  yoctocolors@2.2.0:
-    resolution: {integrity: sha512-xYqdZFUK/VYazNl/oCDYN+3WloWQwMfZxBoiNt6qNyk+xfOdi598muWE42rNZFp1kNOiqW936q5RhUdnpqElSg==}
     engines: {node: '>=18'}
 
   zod-validation-error@4.0.2:
@@ -5447,14 +5019,7 @@ snapshots:
       js-tokens: 4.0.0
       picocolors: 1.1.1
 
-  '@babel/code-frame@8.1.5':
-    dependencies:
-      '@babel/helper-validator-identifier': 8.1.5
-      js-tokens: 10.0.2
-
   '@babel/compat-data@7.29.17': {}
-
-  '@babel/compat-data@8.1.5': {}
 
   '@babel/core@7.29.17':
     dependencies:
@@ -5476,41 +5041,12 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
-  '@babel/core@8.1.5':
-    dependencies:
-      '@babel/code-frame': 8.1.5
-      '@babel/generator': 8.1.5
-      '@babel/helper-compilation-targets': 8.1.5
-      '@babel/helpers': 8.1.5
-      '@babel/parser': 8.1.6
-      '@babel/template': 8.1.5
-      '@babel/traverse': 8.1.6
-      '@babel/types': 8.1.6
-      '@types/convert-source-map': 2.0.3
-      '@types/gensync': 1.0.5
-      convert-source-map: 2.0.0
-      empathic: 2.1.0
-      gensync: 1.0.0-beta.2
-      import-meta-resolve: 4.2.0
-      json5: 2.2.3
-      obug: 3.0.0
-      verkit: 0.5.0
-
   '@babel/generator@7.29.17':
     dependencies:
       '@babel/parser': 7.29.18
       '@babel/types': 7.29.18
       '@jridgewell/gen-mapping': 0.3.13
       '@jridgewell/trace-mapping': 0.3.31
-      jsesc: 3.1.0
-
-  '@babel/generator@8.1.5':
-    dependencies:
-      '@babel/parser': 8.1.6
-      '@babel/types': 8.1.6
-      '@jridgewell/gen-mapping': 0.4.0-beta.0
-      '@jridgewell/trace-mapping': 0.3.31
-      '@types/jsesc': 2.5.1
       jsesc: 3.1.0
 
   '@babel/helper-annotate-as-pure@7.29.17':
@@ -5524,14 +5060,6 @@ snapshots:
       browserslist: 4.29.6
       lru-cache: 5.1.1
       semver: 6.3.2
-
-  '@babel/helper-compilation-targets@8.1.5':
-    dependencies:
-      '@babel/compat-data': 8.1.5
-      '@babel/helper-validator-option': 8.1.5
-      browserslist: 4.29.6
-      flru: 1.0.2
-      verkit: 0.5.0
 
   '@babel/helper-create-class-features-plugin@7.29.18(@babel/core@7.29.17)':
     dependencies:
@@ -5547,8 +5075,6 @@ snapshots:
       - supports-color
 
   '@babel/helper-globals@7.29.17': {}
-
-  '@babel/helper-globals@8.1.5': {}
 
   '@babel/helper-member-expression-to-functions@7.29.18':
     dependencies:
@@ -5598,33 +5124,18 @@ snapshots:
 
   '@babel/helper-string-parser@7.29.17': {}
 
-  '@babel/helper-string-parser@8.1.5': {}
-
   '@babel/helper-validator-identifier@7.29.17': {}
 
-  '@babel/helper-validator-identifier@8.1.5': {}
-
   '@babel/helper-validator-option@7.29.17': {}
-
-  '@babel/helper-validator-option@8.1.5': {}
 
   '@babel/helpers@7.29.17':
     dependencies:
       '@babel/template': 7.29.17
       '@babel/types': 7.29.18
 
-  '@babel/helpers@8.1.5':
-    dependencies:
-      '@babel/template': 8.1.5
-      '@babel/types': 8.1.6
-
   '@babel/parser@7.29.18':
     dependencies:
       '@babel/types': 7.29.18
-
-  '@babel/parser@8.1.6':
-    dependencies:
-      '@babel/types': 8.1.6
 
   '@babel/plugin-syntax-jsx@7.29.17(@babel/core@7.29.17)':
     dependencies:
@@ -5676,12 +5187,6 @@ snapshots:
       '@babel/parser': 7.29.18
       '@babel/types': 7.29.18
 
-  '@babel/template@8.1.5':
-    dependencies:
-      '@babel/code-frame': 8.1.5
-      '@babel/parser': 8.1.6
-      '@babel/types': 8.1.6
-
   '@babel/traverse@7.29.18':
     dependencies:
       '@babel/code-frame': 7.29.17
@@ -5694,25 +5199,10 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
-  '@babel/traverse@8.1.6':
-    dependencies:
-      '@babel/code-frame': 8.1.5
-      '@babel/generator': 8.1.5
-      '@babel/helper-globals': 8.1.5
-      '@babel/parser': 8.1.6
-      '@babel/template': 8.1.5
-      '@babel/types': 8.1.6
-      obug: 3.0.0
-
   '@babel/types@7.29.18':
     dependencies:
       '@babel/helper-string-parser': 7.29.17
       '@babel/helper-validator-identifier': 7.29.17
-
-  '@babel/types@8.1.6':
-    dependencies:
-      '@babel/helper-string-parser': 8.1.5
-      '@babel/helper-validator-identifier': 8.1.5
 
   '@drizzle-team/brocli@0.10.2': {}
 
@@ -6054,12 +5544,6 @@ snapshots:
       graphql: 16.15.0
       tslib: 2.9.1
 
-  '@graphql-codegen/add@8.0.0(graphql@16.15.0)':
-    dependencies:
-      '@graphql-codegen/plugin-helpers': 8.0.0(graphql@16.15.0)
-      graphql: 16.15.0
-      tslib: 2.9.1
-
   '@graphql-codegen/cli@6.3.1(@parcel/watcher@2.6.0)(@types/node@22.20.7)(graphql@16.15.0)(typescript@5.9.3)':
     dependencies:
       '@babel/generator': 7.29.17
@@ -6111,56 +5595,6 @@ snapshots:
       - typescript
       - utf-8-validate
 
-  '@graphql-codegen/cli@8.0.0(@parcel/watcher@2.6.0)(@types/node@22.20.7)(graphql@16.15.0)(typescript@5.9.3)':
-    dependencies:
-      '@babel/generator': 7.29.17
-      '@babel/template': 7.29.17
-      '@babel/types': 7.29.18
-      '@graphql-codegen/client-preset': 7.0.1(graphql@16.15.0)
-      '@graphql-codegen/core': 7.0.0(graphql@16.15.0)
-      '@graphql-codegen/plugin-helpers': 8.0.0(graphql@16.15.0)
-      '@graphql-tools/apollo-engine-loader': 9.0.10(graphql@16.15.0)
-      '@graphql-tools/code-file-loader': 9.1.3(graphql@16.15.0)
-      '@graphql-tools/git-loader': 9.0.11(graphql@16.15.0)
-      '@graphql-tools/github-loader': 10.0.11(@types/node@22.20.7)(graphql@16.15.0)
-      '@graphql-tools/graphql-file-loader': 9.1.3(graphql@16.15.0)
-      '@graphql-tools/json-file-loader': 9.0.10(graphql@16.15.0)
-      '@graphql-tools/load': 9.1.4(graphql@16.15.0)
-      '@graphql-tools/merge': 10.0.10(graphql@16.15.0)
-      '@graphql-tools/url-loader': 10.0.10(@types/node@22.20.7)(graphql@16.15.0)
-      '@graphql-tools/utils': 13.2.3(graphql@16.15.0)
-      '@inquirer/prompts': 8.8.2(@types/node@22.20.7)
-      '@whatwg-node/fetch': 0.10.13
-      chalk: 5.6.2
-      cosmiconfig: 9.0.2(typescript@5.9.3)
-      debounce: 3.0.0
-      detect-indent: 7.0.2
-      graphql: 16.15.0
-      graphql-config: 6.0.0(@types/node@22.20.7)(graphql@16.15.0)(typescript@5.9.3)
-      is-glob: 4.0.3
-      jiti: 2.7.0
-      json-to-pretty-yaml: 1.2.2
-      listr2: 10.2.2
-      log-symbols: 7.0.1
-      micromatch: 4.0.8
-      shell-quote: 1.12.0
-      string-env-interpolation: 1.0.1
-      ts-log: 3.0.3
-      tslib: 2.9.1
-      yaml: 2.9.1
-      yargs: 18.2.1
-    optionalDependencies:
-      '@parcel/watcher': 2.6.0
-    transitivePeerDependencies:
-      - '@fastify/websocket'
-      - '@types/node'
-      - bufferutil
-      - cosmiconfig-toml-loader
-      - crossws
-      - graphql-sock
-      - typescript
-      - utf-8-validate
-
   '@graphql-codegen/client-preset@5.3.0(graphql@16.15.0)':
     dependencies:
       '@babel/helper-plugin-utils': 7.29.17
@@ -6178,36 +5612,11 @@ snapshots:
       graphql: 16.15.0
       tslib: 2.9.1
 
-  '@graphql-codegen/client-preset@7.0.1(graphql@16.15.0)':
-    dependencies:
-      '@babel/helper-plugin-utils': 7.29.17
-      '@babel/template': 7.29.17
-      '@graphql-codegen/add': 8.0.0(graphql@16.15.0)
-      '@graphql-codegen/gql-tag-operations': 7.0.0(graphql@16.15.0)
-      '@graphql-codegen/plugin-helpers': 8.0.0(graphql@16.15.0)
-      '@graphql-codegen/typed-document-node': 8.0.0(graphql@16.15.0)
-      '@graphql-codegen/typescript': 7.0.1(graphql@16.15.0)
-      '@graphql-codegen/typescript-operations': 7.0.4(graphql@16.15.0)
-      '@graphql-codegen/visitor-plugin-common': 8.0.4(graphql@16.15.0)
-      '@graphql-tools/documents': 2.0.0(graphql@16.15.0)
-      '@graphql-tools/utils': 13.2.3(graphql@16.15.0)
-      '@graphql-typed-document-node/core': 3.2.0(graphql@16.15.0)
-      graphql: 16.15.0
-      tslib: 2.9.1
-
   '@graphql-codegen/core@5.0.2(graphql@16.15.0)':
     dependencies:
       '@graphql-codegen/plugin-helpers': 6.3.0(graphql@16.15.0)
       '@graphql-tools/schema': 10.1.5(graphql@16.15.0)
       '@graphql-tools/utils': 12.1.0(graphql@16.15.0)
-      graphql: 16.15.0
-      tslib: 2.9.1
-
-  '@graphql-codegen/core@7.0.0(graphql@16.15.0)':
-    dependencies:
-      '@graphql-codegen/plugin-helpers': 8.0.0(graphql@16.15.0)
-      '@graphql-tools/schema': 11.0.10(graphql@16.15.0)
-      '@graphql-tools/utils': 13.2.3(graphql@16.15.0)
       graphql: 16.15.0
       tslib: 2.9.1
 
@@ -6217,14 +5626,6 @@ snapshots:
       '@graphql-codegen/visitor-plugin-common': 6.3.0(graphql@16.15.0)
       '@graphql-tools/utils': 12.1.0(graphql@16.15.0)
       auto-bind: 4.0.0
-      graphql: 16.15.0
-      tslib: 2.9.1
-
-  '@graphql-codegen/gql-tag-operations@7.0.0(graphql@16.15.0)':
-    dependencies:
-      '@graphql-codegen/plugin-helpers': 8.0.0(graphql@16.15.0)
-      '@graphql-codegen/visitor-plugin-common': 8.0.4(graphql@16.15.0)
-      auto-bind: 5.0.1
       graphql: 16.15.0
       tslib: 2.9.1
 
@@ -6254,16 +5655,6 @@ snapshots:
       import-from: 4.0.0
       tslib: 2.9.1
 
-  '@graphql-codegen/plugin-helpers@8.0.0(graphql@16.15.0)':
-    dependencies:
-      '@graphql-tools/apollo-engine-loader': 9.0.10(graphql@16.15.0)
-      '@graphql-tools/utils': 13.2.3(graphql@16.15.0)
-      change-case-all: 2.2.0
-      common-tags: 1.8.2
-      graphql: 16.15.0
-      import-from: 4.0.0
-      tslib: 2.9.1
-
   '@graphql-codegen/schema-ast@4.1.0(graphql@16.15.0)':
     dependencies:
       '@graphql-codegen/plugin-helpers': 5.1.1(graphql@16.15.0)
@@ -6278,27 +5669,12 @@ snapshots:
       graphql: 16.15.0
       tslib: 2.9.1
 
-  '@graphql-codegen/schema-ast@7.0.0(graphql@16.15.0)':
-    dependencies:
-      '@graphql-codegen/plugin-helpers': 8.0.0(graphql@16.15.0)
-      graphql: 16.15.0
-      tslib: 2.9.1
-
   '@graphql-codegen/typed-document-node@6.1.8(graphql@16.15.0)':
     dependencies:
       '@graphql-codegen/plugin-helpers': 6.3.0(graphql@16.15.0)
       '@graphql-codegen/visitor-plugin-common': 6.3.0(graphql@16.15.0)
       auto-bind: 4.0.0
       change-case-all: 1.0.15
-      graphql: 16.15.0
-      tslib: 2.9.1
-
-  '@graphql-codegen/typed-document-node@8.0.0(graphql@16.15.0)':
-    dependencies:
-      '@graphql-codegen/plugin-helpers': 8.0.0(graphql@16.15.0)
-      '@graphql-codegen/visitor-plugin-common': 8.0.4(graphql@16.15.0)
-      auto-bind: 5.0.1
-      change-case-all: 2.2.0
       graphql: 16.15.0
       tslib: 2.9.1
 
@@ -6320,15 +5696,6 @@ snapshots:
       graphql: 16.15.0
       tslib: 2.9.1
 
-  '@graphql-codegen/typescript-operations@7.0.4(graphql@16.15.0)':
-    dependencies:
-      '@graphql-codegen/plugin-helpers': 8.0.0(graphql@16.15.0)
-      '@graphql-codegen/schema-ast': 7.0.0(graphql@16.15.0)
-      '@graphql-codegen/visitor-plugin-common': 8.0.4(graphql@16.15.0)
-      auto-bind: 5.0.1
-      graphql: 16.15.0
-      tslib: 2.9.1
-
   '@graphql-codegen/typescript@4.1.6(graphql@16.15.0)':
     dependencies:
       '@graphql-codegen/plugin-helpers': 5.1.1(graphql@16.15.0)
@@ -6346,15 +5713,6 @@ snapshots:
       auto-bind: 4.0.0
       graphql: 16.15.0
       tslib: 2.9.1
-
-  '@graphql-codegen/typescript@7.0.1(graphql@16.15.0)':
-    dependencies:
-      '@graphql-codegen/plugin-helpers': 8.0.0(graphql@16.15.0)
-      '@graphql-codegen/schema-ast': 7.0.0(graphql@16.15.0)
-      '@graphql-codegen/visitor-plugin-common': 8.0.4(graphql@16.15.0)
-      auto-bind: 5.0.1
-      graphql: 16.15.0
-      tslib: 2.8.1
 
   '@graphql-codegen/visitor-plugin-common@5.8.0(graphql@16.15.0)':
     dependencies:
@@ -6384,20 +5742,6 @@ snapshots:
       parse-filepath: 1.0.2
       tslib: 2.9.1
 
-  '@graphql-codegen/visitor-plugin-common@8.0.4(graphql@16.15.0)':
-    dependencies:
-      '@graphql-codegen/plugin-helpers': 8.0.0(graphql@16.15.0)
-      '@graphql-tools/optimize': 3.0.0(graphql@16.15.0)
-      '@graphql-tools/relay-operation-optimizer': 8.0.10(graphql@16.15.0)
-      '@graphql-tools/utils': 13.2.3(graphql@16.15.0)
-      auto-bind: 5.0.1
-      change-case-all: 2.2.0
-      dependency-graph: 1.0.0
-      graphql: 16.15.0
-      graphql-tag: 2.12.7(graphql@16.15.0)
-      parse-filepath: 1.0.2
-      tslib: 2.9.1
-
   '@graphql-hive/signal@2.1.0': {}
 
   '@graphql-hive/signal@3.0.0': {}
@@ -6405,14 +5749,6 @@ snapshots:
   '@graphql-tools/apollo-engine-loader@8.0.40(graphql@16.15.0)':
     dependencies:
       '@graphql-tools/utils': 12.1.0(graphql@16.15.0)
-      '@whatwg-node/fetch': 0.12.1
-      graphql: 16.15.0
-      sync-fetch: 0.7.1
-      tslib: 2.9.1
-
-  '@graphql-tools/apollo-engine-loader@9.0.10(graphql@16.15.0)':
-    dependencies:
-      '@graphql-tools/utils': 13.2.3(graphql@16.15.0)
       '@whatwg-node/fetch': 0.12.1
       graphql: 16.15.0
       sync-fetch: 0.7.1
@@ -6447,15 +5783,6 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
-  '@graphql-tools/code-file-loader@9.1.3(graphql@16.15.0)':
-    dependencies:
-      '@graphql-tools/graphql-tag-pluck': 9.0.11(graphql@16.15.0)
-      '@graphql-tools/load-files': 8.0.10(graphql@16.15.0)
-      '@graphql-tools/utils': 13.2.3(graphql@16.15.0)
-      graphql: 16.15.0
-      tslib: 2.9.1
-      unixify: 1.0.0
-
   '@graphql-tools/delegate@12.3.6(graphql@16.15.0)':
     dependencies:
       '@graphql-tools/batch-execute': 10.3.2(graphql@16.15.0)
@@ -6479,11 +5806,6 @@ snapshots:
       tslib: 2.9.1
 
   '@graphql-tools/documents@1.0.2(graphql@16.15.0)':
-    dependencies:
-      graphql: 16.15.0
-      tslib: 2.9.1
-
-  '@graphql-tools/documents@2.0.0(graphql@16.15.0)':
     dependencies:
       graphql: 16.15.0
       tslib: 2.9.1
@@ -6616,29 +5938,6 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
-  '@graphql-tools/git-loader@9.0.11(graphql@16.15.0)':
-    dependencies:
-      '@graphql-tools/graphql-tag-pluck': 9.0.11(graphql@16.15.0)
-      '@graphql-tools/utils': 13.2.3(graphql@16.15.0)
-      graphql: 16.15.0
-      is-glob: 4.0.3
-      micromatch: 4.0.8
-      tslib: 2.9.1
-      unixify: 1.0.0
-
-  '@graphql-tools/github-loader@10.0.11(@types/node@22.20.7)(graphql@16.15.0)':
-    dependencies:
-      '@graphql-tools/executor-http': 4.0.3(@types/node@22.20.7)(graphql@16.15.0)
-      '@graphql-tools/graphql-tag-pluck': 9.0.11(graphql@16.15.0)
-      '@graphql-tools/utils': 13.2.3(graphql@16.15.0)
-      '@whatwg-node/fetch': 0.12.1
-      '@whatwg-node/promise-helpers': 2.0.2
-      graphql: 16.15.0
-      sync-fetch: 0.7.1
-      tslib: 2.9.1
-    transitivePeerDependencies:
-      - '@types/node'
-
   '@graphql-tools/github-loader@9.1.13(@types/node@22.20.7)(graphql@16.15.0)':
     dependencies:
       '@graphql-tools/executor-http': 3.6.2(@types/node@22.20.7)(graphql@16.15.0)
@@ -6682,16 +5981,6 @@ snapshots:
       tslib: 2.9.1
     transitivePeerDependencies:
       - supports-color
-
-  '@graphql-tools/graphql-tag-pluck@9.0.11(graphql@16.15.0)':
-    dependencies:
-      '@babel/core': 8.1.5
-      '@babel/parser': 8.1.6
-      '@babel/traverse': 8.1.6
-      '@babel/types': 8.1.6
-      '@graphql-tools/utils': 13.2.3(graphql@16.15.0)
-      graphql: 16.15.0
-      tslib: 2.9.1
 
   '@graphql-tools/import@7.2.4(graphql@16.15.0)':
     dependencies:
@@ -6762,22 +6051,10 @@ snapshots:
       graphql: 16.15.0
       tslib: 2.9.1
 
-  '@graphql-tools/optimize@3.0.0(graphql@16.15.0)':
-    dependencies:
-      graphql: 16.15.0
-      tslib: 2.9.1
-
   '@graphql-tools/relay-operation-optimizer@7.1.14(graphql@16.15.0)':
     dependencies:
       '@ardatan/relay-compiler': 13.0.4(graphql@16.15.0)
       '@graphql-tools/utils': 12.1.0(graphql@16.15.0)
-      graphql: 16.15.0
-      tslib: 2.9.1
-
-  '@graphql-tools/relay-operation-optimizer@8.0.10(graphql@16.15.0)':
-    dependencies:
-      '@ardatan/relay-compiler': 13.0.4(graphql@16.15.0)
-      '@graphql-tools/utils': 13.2.3(graphql@16.15.0)
       graphql: 16.15.0
       tslib: 2.9.1
 
@@ -6894,8 +6171,6 @@ snapshots:
 
   '@inquirer/ansi@1.0.2': {}
 
-  '@inquirer/ansi@2.1.2': {}
-
   '@inquirer/checkbox@4.3.2(@types/node@22.20.7)':
     dependencies:
       '@inquirer/ansi': 1.0.2
@@ -6906,26 +6181,10 @@ snapshots:
     optionalDependencies:
       '@types/node': 22.20.7
 
-  '@inquirer/checkbox@5.3.2(@types/node@22.20.7)':
-    dependencies:
-      '@inquirer/ansi': 2.1.2
-      '@inquirer/core': 12.1.2(@types/node@22.20.7)
-      '@inquirer/figures': 2.1.1
-      '@inquirer/type': 4.3.2(@types/node@22.20.7)
-    optionalDependencies:
-      '@types/node': 22.20.7
-
   '@inquirer/confirm@5.1.21(@types/node@22.20.7)':
     dependencies:
       '@inquirer/core': 10.3.2(@types/node@22.20.7)
       '@inquirer/type': 3.0.10(@types/node@22.20.7)
-    optionalDependencies:
-      '@types/node': 22.20.7
-
-  '@inquirer/confirm@6.4.2(@types/node@22.20.7)':
-    dependencies:
-      '@inquirer/core': 12.1.2(@types/node@22.20.7)
-      '@inquirer/type': 4.3.2(@types/node@22.20.7)
     optionalDependencies:
       '@types/node': 22.20.7
 
@@ -6942,32 +6201,11 @@ snapshots:
     optionalDependencies:
       '@types/node': 22.20.7
 
-  '@inquirer/core@12.1.2(@types/node@22.20.7)':
-    dependencies:
-      '@inquirer/ansi': 2.1.2
-      '@inquirer/figures': 2.1.1
-      '@inquirer/type': 4.3.2(@types/node@22.20.7)
-      cli-width: 4.1.0
-      fast-string-width: 3.0.2
-      fast-wrap-ansi: 0.2.4
-      mute-stream: 3.0.0
-      signal-exit: 4.1.0
-    optionalDependencies:
-      '@types/node': 22.20.7
-
   '@inquirer/editor@4.2.23(@types/node@22.20.7)':
     dependencies:
       '@inquirer/core': 10.3.2(@types/node@22.20.7)
       '@inquirer/external-editor': 1.0.3(@types/node@22.20.7)
       '@inquirer/type': 3.0.10(@types/node@22.20.7)
-    optionalDependencies:
-      '@types/node': 22.20.7
-
-  '@inquirer/editor@5.5.1(@types/node@22.20.7)':
-    dependencies:
-      '@inquirer/core': 12.1.2(@types/node@22.20.7)
-      '@inquirer/external-editor': 3.1.2(@types/node@22.20.7)
-      '@inquirer/type': 4.3.2(@types/node@22.20.7)
     optionalDependencies:
       '@types/node': 22.20.7
 
@@ -6979,21 +6217,7 @@ snapshots:
     optionalDependencies:
       '@types/node': 22.20.7
 
-  '@inquirer/expand@5.2.2(@types/node@22.20.7)':
-    dependencies:
-      '@inquirer/core': 12.1.2(@types/node@22.20.7)
-      '@inquirer/type': 4.3.2(@types/node@22.20.7)
-    optionalDependencies:
-      '@types/node': 22.20.7
-
   '@inquirer/external-editor@1.0.3(@types/node@22.20.7)':
-    dependencies:
-      chardet: 2.2.0
-      iconv-lite: 0.7.3
-    optionalDependencies:
-      '@types/node': 22.20.7
-
-  '@inquirer/external-editor@3.1.2(@types/node@22.20.7)':
     dependencies:
       chardet: 2.2.0
       iconv-lite: 0.7.3
@@ -7002,19 +6226,10 @@ snapshots:
 
   '@inquirer/figures@1.0.15': {}
 
-  '@inquirer/figures@2.1.1': {}
-
   '@inquirer/input@4.3.1(@types/node@22.20.7)':
     dependencies:
       '@inquirer/core': 10.3.2(@types/node@22.20.7)
       '@inquirer/type': 3.0.10(@types/node@22.20.7)
-    optionalDependencies:
-      '@types/node': 22.20.7
-
-  '@inquirer/input@5.2.2(@types/node@22.20.7)':
-    dependencies:
-      '@inquirer/core': 12.1.2(@types/node@22.20.7)
-      '@inquirer/type': 4.3.2(@types/node@22.20.7)
     optionalDependencies:
       '@types/node': 22.20.7
 
@@ -7025,26 +6240,11 @@ snapshots:
     optionalDependencies:
       '@types/node': 22.20.7
 
-  '@inquirer/number@4.3.2(@types/node@22.20.7)':
-    dependencies:
-      '@inquirer/core': 12.1.2(@types/node@22.20.7)
-      '@inquirer/type': 4.3.2(@types/node@22.20.7)
-    optionalDependencies:
-      '@types/node': 22.20.7
-
   '@inquirer/password@4.0.23(@types/node@22.20.7)':
     dependencies:
       '@inquirer/ansi': 1.0.2
       '@inquirer/core': 10.3.2(@types/node@22.20.7)
       '@inquirer/type': 3.0.10(@types/node@22.20.7)
-    optionalDependencies:
-      '@types/node': 22.20.7
-
-  '@inquirer/password@5.3.2(@types/node@22.20.7)':
-    dependencies:
-      '@inquirer/ansi': 2.1.2
-      '@inquirer/core': 12.1.2(@types/node@22.20.7)
-      '@inquirer/type': 4.3.2(@types/node@22.20.7)
     optionalDependencies:
       '@types/node': 22.20.7
 
@@ -7063,33 +6263,11 @@ snapshots:
     optionalDependencies:
       '@types/node': 22.20.7
 
-  '@inquirer/prompts@8.8.2(@types/node@22.20.7)':
-    dependencies:
-      '@inquirer/checkbox': 5.3.2(@types/node@22.20.7)
-      '@inquirer/confirm': 6.4.2(@types/node@22.20.7)
-      '@inquirer/editor': 5.5.1(@types/node@22.20.7)
-      '@inquirer/expand': 5.2.2(@types/node@22.20.7)
-      '@inquirer/input': 5.2.2(@types/node@22.20.7)
-      '@inquirer/number': 4.3.2(@types/node@22.20.7)
-      '@inquirer/password': 5.3.2(@types/node@22.20.7)
-      '@inquirer/rawlist': 5.4.2(@types/node@22.20.7)
-      '@inquirer/search': 4.4.2(@types/node@22.20.7)
-      '@inquirer/select': 5.3.2(@types/node@22.20.7)
-    optionalDependencies:
-      '@types/node': 22.20.7
-
   '@inquirer/rawlist@4.1.11(@types/node@22.20.7)':
     dependencies:
       '@inquirer/core': 10.3.2(@types/node@22.20.7)
       '@inquirer/type': 3.0.10(@types/node@22.20.7)
       yoctocolors-cjs: 2.1.3
-    optionalDependencies:
-      '@types/node': 22.20.7
-
-  '@inquirer/rawlist@5.4.2(@types/node@22.20.7)':
-    dependencies:
-      '@inquirer/core': 12.1.2(@types/node@22.20.7)
-      '@inquirer/type': 4.3.2(@types/node@22.20.7)
     optionalDependencies:
       '@types/node': 22.20.7
 
@@ -7099,14 +6277,6 @@ snapshots:
       '@inquirer/figures': 1.0.15
       '@inquirer/type': 3.0.10(@types/node@22.20.7)
       yoctocolors-cjs: 2.1.3
-    optionalDependencies:
-      '@types/node': 22.20.7
-
-  '@inquirer/search@4.4.2(@types/node@22.20.7)':
-    dependencies:
-      '@inquirer/core': 12.1.2(@types/node@22.20.7)
-      '@inquirer/figures': 2.1.1
-      '@inquirer/type': 4.3.2(@types/node@22.20.7)
     optionalDependencies:
       '@types/node': 22.20.7
 
@@ -7120,31 +6290,13 @@ snapshots:
     optionalDependencies:
       '@types/node': 22.20.7
 
-  '@inquirer/select@5.3.2(@types/node@22.20.7)':
-    dependencies:
-      '@inquirer/ansi': 2.1.2
-      '@inquirer/core': 12.1.2(@types/node@22.20.7)
-      '@inquirer/figures': 2.1.1
-      '@inquirer/type': 4.3.2(@types/node@22.20.7)
-    optionalDependencies:
-      '@types/node': 22.20.7
-
   '@inquirer/type@3.0.10(@types/node@22.20.7)':
-    optionalDependencies:
-      '@types/node': 22.20.7
-
-  '@inquirer/type@4.3.2(@types/node@22.20.7)':
     optionalDependencies:
       '@types/node': 22.20.7
 
   '@isaacs/nonrecursive-glob-match@1.1.0': {}
 
   '@jridgewell/gen-mapping@0.3.13':
-    dependencies:
-      '@jridgewell/sourcemap-codec': 1.6.0
-      '@jridgewell/trace-mapping': 0.3.31
-
-  '@jridgewell/gen-mapping@0.4.0-beta.0':
     dependencies:
       '@jridgewell/sourcemap-codec': 1.6.0
       '@jridgewell/trace-mapping': 0.3.31
@@ -7701,8 +6853,6 @@ snapshots:
       '@types/deep-eql': 4.0.2
       assertion-error: 2.0.1
 
-  '@types/convert-source-map@2.0.3': {}
-
   '@types/deep-eql@4.0.2': {}
 
   '@types/eslint@9.6.1':
@@ -7711,10 +6861,6 @@ snapshots:
       '@types/json-schema': 7.0.15
 
   '@types/estree@1.0.11': {}
-
-  '@types/gensync@1.0.5': {}
-
-  '@types/jsesc@2.5.1': {}
 
   '@types/json-schema@7.0.15': {}
 
@@ -8068,8 +7214,6 @@ snapshots:
 
   auto-bind@4.0.0: {}
 
-  auto-bind@5.0.1: {}
-
   available-typed-arrays@1.0.7:
     dependencies:
       possible-typed-array-names: 1.1.0
@@ -8182,8 +7326,6 @@ snapshots:
       ansi-styles: 4.3.0
       supports-color: 7.2.0
 
-  chalk@5.6.2: {}
-
   change-case-all@1.0.15:
     dependencies:
       change-case: 4.1.2
@@ -8196,13 +7338,6 @@ snapshots:
       title-case: 3.0.3
       upper-case: 2.0.2
       upper-case-first: 2.0.2
-
-  change-case-all@2.2.0:
-    dependencies:
-      change-case: 5.4.4
-      sponge-case: 2.0.3
-      swap-case: 3.0.3
-      title-case: 3.0.3
 
   change-case@4.1.2:
     dependencies:
@@ -8218,8 +7353,6 @@ snapshots:
       sentence-case: 3.0.4
       snake-case: 3.0.4
       tslib: 2.9.1
-
-  change-case@5.4.4: {}
 
   chardet@2.2.0: {}
 
@@ -8249,12 +7382,6 @@ snapshots:
       string-width: 4.2.3
       strip-ansi: 6.0.1
       wrap-ansi: 7.0.0
-
-  cliui@9.0.1:
-    dependencies:
-      string-width: 7.2.0
-      strip-ansi: 7.2.0
-      wrap-ansi: 9.0.2
 
   color-convert@2.0.1:
     dependencies:
@@ -8365,8 +7492,6 @@ snapshots:
 
   debounce@2.2.0: {}
 
-  debounce@3.0.0: {}
-
   debug@2.6.9:
     dependencies:
       ms: 2.0.0
@@ -8406,8 +7531,6 @@ snapshots:
   destroy@1.2.0: {}
 
   detect-indent@6.1.0: {}
-
-  detect-indent@7.0.2: {}
 
   detect-libc@2.0.2: {}
 
@@ -8459,8 +7582,6 @@ snapshots:
   emoji-regex@8.0.0: {}
 
   emoji-regex@9.2.2: {}
-
-  empathic@2.1.0: {}
 
   encodeurl@2.0.3: {}
 
@@ -8961,16 +8082,6 @@ snapshots:
 
   fast-levenshtein@2.0.6: {}
 
-  fast-string-truncated-width@3.0.3: {}
-
-  fast-string-width@3.0.2:
-    dependencies:
-      fast-string-truncated-width: 3.0.3
-
-  fast-wrap-ansi@0.2.4:
-    dependencies:
-      fast-string-width: 3.0.2
-
   fastq@1.20.3:
     dependencies:
       reusify: 1.1.0
@@ -9015,8 +8126,6 @@ snapshots:
       keyv: 4.5.4
 
   flatted@3.6.1: {}
-
-  flru@1.0.2: {}
 
   for-each@0.3.5:
     dependencies:
@@ -9265,8 +8374,6 @@ snapshots:
 
   import-from@4.0.0: {}
 
-  import-meta-resolve@4.2.0: {}
-
   imurmurhash@0.1.4: {}
 
   inherits@2.0.4: {}
@@ -9425,8 +8532,6 @@ snapshots:
 
   is-unicode-supported@0.1.0: {}
 
-  is-unicode-supported@2.1.0: {}
-
   is-upper-case@2.0.2:
     dependencies:
       tslib: 2.9.1
@@ -9480,8 +8585,6 @@ snapshots:
   jose@5.10.0: {}
 
   js-base64@3.9.8: {}
-
-  js-tokens@10.0.2: {}
 
   js-tokens@4.0.0: {}
 
@@ -9602,14 +8705,6 @@ snapshots:
 
   lines-and-columns@1.2.4: {}
 
-  listr2@10.2.2:
-    dependencies:
-      cli-truncate: 5.2.0
-      eventemitter3: 5.0.4
-      log-update: 6.1.0
-      rfdc: 1.4.1
-      wrap-ansi: 10.0.2
-
   listr2@9.0.5:
     dependencies:
       cli-truncate: 5.2.0
@@ -9631,11 +8726,6 @@ snapshots:
     dependencies:
       chalk: 4.1.2
       is-unicode-supported: 0.1.0
-
-  log-symbols@7.0.1:
-    dependencies:
-      is-unicode-supported: 2.1.0
-      yoctocolors: 2.2.0
 
   log-update@6.1.0:
     dependencies:
@@ -9734,8 +8824,6 @@ snapshots:
   ms@2.1.3: {}
 
   mute-stream@2.0.0: {}
-
-  mute-stream@3.0.0: {}
 
   nanoid@3.3.20: {}
 
@@ -10309,8 +9397,6 @@ snapshots:
     dependencies:
       tslib: 2.9.1
 
-  sponge-case@2.0.3: {}
-
   sprintf-js@1.1.3: {}
 
   stable-hash-x@0.2.0: {}
@@ -10418,8 +9504,6 @@ snapshots:
     dependencies:
       tslib: 2.9.1
 
-  swap-case@3.0.3: {}
-
   sync-fetch@0.7.1:
     dependencies:
       node-fetch: 3.3.2
@@ -10459,8 +9543,6 @@ snapshots:
 
   ts-log@2.2.7: {}
 
-  ts-log@3.0.3: {}
-
   tsconfck@3.1.6(typescript@5.9.3):
     optionalDependencies:
       typescript: 5.9.3
@@ -10473,8 +9555,6 @@ snapshots:
       strip-bom: 3.0.0
 
   tslib@2.6.3: {}
-
-  tslib@2.8.1: {}
 
   tslib@2.9.1: {}
 
@@ -10605,8 +9685,6 @@ snapshots:
       typescript: 5.9.3
 
   vary@1.1.2: {}
-
-  verkit@0.5.0: {}
 
   vite-node@3.2.4(@types/node@22.20.7)(jiti@2.7.0)(lightningcss@1.33.0)(tsx@4.23.15)(yaml@2.9.1):
     dependencies:
@@ -10747,11 +9825,6 @@ snapshots:
 
   word-wrap@1.2.5: {}
 
-  wrap-ansi@10.0.2:
-    dependencies:
-      ansi-styles: 6.2.3
-      string-width: 8.3.0
-
   wrap-ansi@6.2.0:
     dependencies:
       ansi-styles: 4.3.0
@@ -10780,8 +9853,6 @@ snapshots:
 
   yargs-parser@21.1.1: {}
 
-  yargs-parser@22.0.0: {}
-
   yargs@17.7.3:
     dependencies:
       cliui: 8.0.1
@@ -10792,20 +9863,9 @@ snapshots:
       y18n: 5.0.8
       yargs-parser: 21.1.1
 
-  yargs@18.2.1:
-    dependencies:
-      cliui: 9.0.1
-      escalade: 3.2.0
-      get-caller-file: 2.0.5
-      string-width: 8.3.0
-      y18n: 5.0.8
-      yargs-parser: 22.0.0
-
   yocto-queue@0.1.0: {}
 
   yoctocolors-cjs@2.1.3: {}
-
-  yoctocolors@2.2.0: {}
 
   zod-validation-error@4.0.2(zod@4.6.7):
     dependencies:

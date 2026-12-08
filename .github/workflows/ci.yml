@@ -62,7 +62,7 @@ jobs:
             channel-smoke
           trap 'docker logs channel-smoke; docker rm --force channel-smoke' EXIT
           for startup in 1 2; do
-            curl --fail --silent --show-error --retry 30 --retry-connrefused \
+            curl --fail --silent --show-error --max-time 5 --retry 30 --retry-all-errors \
               --retry-delay 1 --output /tmp/login.html http://localhost:3000/auth/login
             docker exec channel-smoke node --input-type=module -e '
               import { createClient } from "@libsql/client";
