@@ -6,6 +6,15 @@ Visit the [`shopify.dev` documentation](https://shopify.dev/docs/api/shopify-app
 
 ## Quick start
 
+### Prerequisites
+
+Use Node.js **22.22.0+ on the 22.x line, 24.x, or 26+** and the pnpm version pinned in `package.json` (currently 10.34.5). Node 20 is no longer supported by the Shopify and GraphQL tooling. The Docker image uses Node 24.
+
+```shell
+corepack enable
+pnpm install --frozen-lockfile
+```
+
 ### Update Shopify app config
 
 The first thing you should do when setting up your Sales Channel app is update the placeholder values in the [Shopify config toml](/shopify.app.toml).
@@ -109,13 +118,26 @@ For more information on the Shopify Dev MCP please read [the documentation](http
 ### Application Storage
 
 This template uses [Drizzle ORM](https://orm.drizzle.team/) to store session data, by default using an [SQLite](https://www.sqlite.org/index.html) database.
-The database is defined as a schema in `/app/utils/schema.server.ts`.
+The database is defined as a schema in `/app/db/schema.ts`.
 
 This use of SQLite works in production if your app runs as a single instance.
 The database that works best for you depends on the data your app needs and how it is queried.
 
 The database is not in source control and therefore will not be persisted between deploys. This is fine for our usecase, it simply means that a fresh
 session will need to be created between deploys. If you have a need to use a persisted database, you can use any for which we have a [SessionStorage adapter package](https://github.com/Shopify/shopify-api-js/blob/main/packages/shopify-api/docs/guides/session-storage.md).
+
+### Upgrading an existing session database
+
+Back up your SQLite database before upgrading dependencies. Run `pnpm run setup` against the deployed `DATABASE_URL` **before starting the upgraded app**; startup also runs this command. Migration `0001_session_refresh_tokens.sql` preserves existing rows, adds online-user and refresh-token metadata, and normalizes missing access tokens to empty strings. Do not edit or rerun migration `0000` manually.
+
+The old adapter did not save refresh tokens. The migration cannot recover those credentials: merchants with expired legacy sessions may need to reopen the app to authenticate again. Test this recovery and a complete offline-token refresh cycle on a development store before deploying.
+
+### Tests
+
+- `pnpm test:unit`: unit and database-migration tests; runs in CI.
+- `pnpm test`: also includes the partner-customization guards. Seven assertions intentionally fail in the uncustomized template until the config and project URL placeholders described above are replaced.
+- `pnpm typecheck`, `pnpm lint`, `pnpm build`: generated types, lint rules, and production bundles.
+- `pnpm audit --registry=https://registry.npmjs.org`: security audit (the Shopify package proxy does not implement the audit endpoint).
 
 ### Build
 

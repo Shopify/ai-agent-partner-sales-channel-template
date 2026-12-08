@@ -42,7 +42,7 @@ export async function loader({ context }: Route.LoaderArgs) {
 
 export default function AppLayout({ loaderData }: Route.ComponentProps) {
   return (
-    <AppProvider apiKey={loaderData.apiKey} embedded>
+    <AppProvider apiKey={loaderData.apiKey}>
       <PolarisProvider i18n={loaderData.polarisLocale}>
         <Outlet />
       </PolarisProvider>

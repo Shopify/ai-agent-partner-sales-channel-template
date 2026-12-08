@@ -12,7 +12,7 @@ updates:
     schedule:
       interval: 'weekly'
     # Dependabot defaults to 5 open pull requests at a time
-    open-pull-requests-limit: 100
+    open-pull-requests-limit: 10
 
     # Cooldown is the number of days after a release to wait until opening a PR
     # This gives us more confidence changes can be merged because changes have been community tested.
@@ -23,9 +23,41 @@ updates:
       semver-minor-days: 14
       semver-patch-days: 14
 
+    # Revisit these when raising the minimum Node runtime or when Shopify's
+    # app adapter supports React Router 8. Newer majors are not compatible yet.
+    ignore:
+      - dependency-name: '@types/node'
+        update-types: ['version-update:semver-major']
+      - dependency-name: 'react-router'
+        versions: ['>=8']
+      - dependency-name: '@react-router/*'
+        versions: ['>=8']
+
     groups:
 
-      # Group together PRs of dependant packages
+      # Upgrade packages with shared peer/version requirements together.
+      shopify-auth:
+        patterns:
+          - '@shopify/shopify-app-react-router'
+          - '@shopify/shopify-app-session-storage-*'
+          - '@shopify/admin-api-client'
+      graphql-codegen:
+        patterns:
+          - '@graphql-codegen/*'
+          - '@shopify/api-codegen-preset'
+          - 'graphql-config'
+      eslint:
+        patterns:
+          - '@typescript-eslint/*'
+          - '@types/eslint'
+          - 'eslint*'
+      i18next:
+        patterns:
+          - '*i18next*'
+      tailwind:
+        patterns:
+          - 'tailwindcss'
+          - '@tailwindcss/*'
       drizzle:
         patterns:
           - 'drizzle-orm'
