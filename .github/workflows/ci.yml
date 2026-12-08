@@ -41,3 +41,38 @@ jobs:
 
       - name: Build application
         run: npm run build
+
+  Docker:
+    name: Docker production smoke
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+
+      - name: Build production image
+        run: docker build --tag channel-smoke .
+
+      - name: Verify production startup and migrations
+        run: |
+          docker run --detach --name channel-smoke \
+            --publish 127.0.0.1:3000:3000 \
+            --env NODE_ENV=production \
+            --env SHOPIFY_API_KEY=smoke-test-key \
+            --env SHOPIFY_API_SECRET=smoke-test-secret-not-a-real-credential \
+            --env SHOPIFY_APP_URL=http://localhost:3000 \
+            channel-smoke
+          trap 'docker logs channel-smoke; docker rm --force channel-smoke' EXIT
+          for startup in 1 2; do
+            curl --fail --silent --show-error --retry 30 --retry-connrefused \
+              --retry-delay 1 --output /tmp/login.html http://localhost:3000/auth/login
+            docker exec channel-smoke node --input-type=module -e '
+              import { createClient } from "@libsql/client";
+              const db = createClient({ url: "file:dev.sqlite" });
+              const columns = await db.execute("PRAGMA table_info(Session)");
+              const migrations = await db.execute("SELECT COUNT(*) AS count FROM __drizzle_migrations");
+              if (columns.rows.length !== 17 || Number(migrations.rows[0].count) !== 2) {
+                throw new Error("Session migrations did not run correctly");
+              }
+              db.close();
+            '
+            if [ "$startup" = 1 ]; then docker restart channel-smoke; fi
+          done
