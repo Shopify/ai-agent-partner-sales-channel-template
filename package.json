@@ -7,7 +7,7 @@
   "license": "MIT",
   "author": "Shopify Inc.",
   "engines": {
-    "node": "^22.22.0 || ^24.0.0 || >=26.0.0"
+    "node": "^22.22.0 || ^24.11.0 || >=26.0.0"
   },
   "scripts": {
     "build": "react-router build",

@@ -8,7 +8,7 @@ Visit the [`shopify.dev` documentation](https://shopify.dev/docs/api/shopify-app
 
 ### Prerequisites
 
-Use Node.js **22.22.0+ on the 22.x line, 24.x, or 26+** and the pnpm version pinned in `package.json` (currently 10.34.5). Node 20 is no longer supported by the Shopify and GraphQL tooling. The Docker image uses Node 24.
+Use Node.js **22.22.0+ on the 22.x line, 24.11.0+ on the 24.x line, or 26+** and the pnpm version pinned in `package.json` (currently 10.34.5). Node 20 is no longer supported by the Shopify and GraphQL tooling. The Docker image uses Node 24.
 
 ```shell
 corepack enable
