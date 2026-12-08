@@ -12,22 +12,25 @@ jobs:
     runs-on: ubuntu-latest
     strategy:
       matrix:
-        node: [20.19.0, 22.12.0, 24]
+        node: ["22.22.0", "24", "26"]
         manager: ["pnpm"]
     steps:
-      - uses: actions/checkout@08c6903cd8c0fde910a37f88322edcfb5dd907a8 # v5.0.0
-      - uses: actions/setup-node@48b55a011bda9f5d6aeb4c2d9c7362e8dae4041e # v6.4.0
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
         with:
           node-version: ${{ matrix.node }}
 
       - name: Install pnpm
         if: ${{ matrix.manager == 'pnpm' }}
-        uses: pnpm/action-setup@903f9c1a6ebcba6cf41d87230be49611ac97822e # v6
-        with:
-          version: 10
+        uses: pnpm/action-setup@73e46992e05b19abd31f2f3c20e0e7370d762115 # v6.1.1
 
       - name: Install dependencies using ${{ matrix.manager }}
-        run: ${{ matrix.manager }} install
+        run: ${{ matrix.manager }} install --frozen-lockfile
+
+      # The full suite also contains partner-customization guards that intentionally
+      # fail until template placeholders are replaced. Keep testing the real units.
+      - name: Run unit and migration tests
+        run: pnpm run test:unit
 
       - name: Run TypeScript type checking
         if: ${{ !startsWith(github.head_ref || github.ref_name, 'javascript') }}
@@ -38,3 +41,38 @@ jobs:
 
       - name: Build application
         run: npm run build
+
+  Docker:
+    name: Docker production smoke
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+
+      - name: Build production image
+        run: docker build --tag channel-smoke .
+
+      - name: Verify production startup and migrations
+        run: |
+          docker run --detach --name channel-smoke \
+            --publish 127.0.0.1:3000:3000 \
+            --env NODE_ENV=production \
+            --env SHOPIFY_API_KEY=smoke-test-key \
+            --env SHOPIFY_API_SECRET=smoke-test-secret-not-a-real-credential \
+            --env SHOPIFY_APP_URL=http://localhost:3000 \
+            channel-smoke
+          trap 'docker logs channel-smoke; docker rm --force channel-smoke' EXIT
+          for startup in 1 2; do
+            curl --fail --silent --show-error --max-time 5 --retry 30 --retry-all-errors \
+              --retry-delay 1 --output /tmp/login.html http://localhost:3000/auth/login
+            docker exec channel-smoke node --input-type=module -e '
+              import { createClient } from "@libsql/client";
+              const db = createClient({ url: "file:dev.sqlite" });
+              const columns = await db.execute("PRAGMA table_info(Session)");
+              const migrations = await db.execute("SELECT COUNT(*) AS count FROM __drizzle_migrations");
+              if (columns.rows.length !== 17 || Number(migrations.rows[0].count) !== 2) {
+                throw new Error("Session migrations did not run correctly");
+              }
+              db.close();
+            '
+            if [ "$startup" = 1 ]; then docker restart channel-smoke; fi
+          done

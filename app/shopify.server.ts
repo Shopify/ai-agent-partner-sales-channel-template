@@ -21,7 +21,17 @@ const shopify = shopifyApp({
     expiringOfflineAccessTokens: true,
   },
   ...(process.env.SHOP_CUSTOM_DOMAIN
-    ? { customShopDomains: [process.env.SHOP_CUSTOM_DOMAIN] }
+    ? {
+        domainTransformations: [
+          {
+            match: new RegExp(
+              `^[a-zA-Z0-9][a-zA-Z0-9-_]*\\.${process.env.SHOP_CUSTOM_DOMAIN.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")}$`,
+            ),
+            transform: "$0",
+            includeHost: false,
+          },
+        ],
+      }
     : {}),
 });
 
