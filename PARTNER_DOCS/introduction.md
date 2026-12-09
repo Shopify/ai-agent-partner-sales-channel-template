@@ -12,6 +12,15 @@ This documentation is intended for the engineering and development teams respons
 
 > **Note:** Before proceeding with the technical implementation, someone on your team should create a Shopify Partner account. Any member of your organization can sign up directly. Keep in mind that the email address used to create the Partner account will be set as the account owner email on all dev stores created through the Vibe Store APIs, and will remain the owner until a store is claimed by the end user.
 
+## Shareable agent skills
+
+These standalone skills cover external storefront domain publishing and ownership verification:
+
+- [Integrate the domain APIs](skills/shopify-external-domain-integration/SKILL.md): for partner engineering teams and coding agents implementing backend support, permissions, DNS handling, and tests.
+- [Use the integrated domain APIs](skills/shopify-external-domains/SKILL.md): for runtime agents publishing hostnames and guiding DNS verification through the partner's authenticated tools.
+
+Share either skill directory independently. Keep the filename `SKILL.md` and its parent directory name when installing it in an agent host's skills directory. The runtime skill describes the Shopify operations; each partner must expose and document its own authenticated tool interface.
+
 ## In This Guide
 
 - [Merchant Journey](merchant_journey/overall_merchant_flow.md)
